@@ -1,0 +1,1251 @@
+{
+  "id": "vunesp-2026",
+  "titulo": "Simulado 1 — Prova VUNESP 2026 (Aluno-Soldado PM-SP)",
+  "descricao": "Prova real aplicada em 20/09/2026 (Edital DP-3/321/26), 60 questões, com gabarito definitivo oficial. Nenhuma questão anulada. A mais recente e mais parecida com a sua prova.",
+  "duracaoMinutos": 300,
+  "notaMinima": 30,
+  "fontes": [
+    {
+      "descricao": "Caderno de questões — PMES2601/001 Aluno-Soldado PM, versão 1 (20/09/2026)",
+      "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/159542/vunesp-2026-pm-sp-aluno-soldado-pm-prova.pdf"
+    },
+    {
+      "descricao": "Gabarito definitivo — Comunicado DP-031/321/26 (DOE 13/10/2026)",
+      "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/COMUNICADO-No-DP-031_321_26-Gabarito-Definitivo-da-prova-escrita-Edital-3-321-26.pdf"
+    }
+  ],
+  "textos": [
+    {
+      "id": "t1",
+      "titulo": "Domingo do calulu",
+      "conteudo": "Há regressos assim. Sem sair do lugar, me dou por regressado a Benguela¹ através da cozinha, juntando no refogado restos de uma identidade adormecida. A minha cultura! Afinal, de que sou feito?, **ainda ontem me perguntaram**; deve ser **por causa do** **sotaque**, ou **da** falta dele. Pode vos parecer disparatado e absurdo, **mas** a verdade é que me questionam várias vezes **sobre** a minha angolanidade: há quanto tempo não vais **a** **Angola**?, qual foi a última vez que lá foste?\n\nA **receita** nunca me foi ensinada, por isso vou acrescentando, improvisando, tal como o cozinhador João Carlos Silva, tal qual um Avillez, manuseando a faca com a mestria de um samurai. Tenho o **tacho** de boca larga, inoxidável e um tanto reluzente demais, comparando com aquelas velhas panelas pretas, calcinadas **de** tanto irem ao fogo, e que passavam de geração em geração, **encerrando** em si histórias de refeições **memoráveis** que duravam tardes inteiras. Começo por refogar metade de uma cebola picada em óleo de palma, depois o tomate maduro cortado aos cubos, as postas de corvina seca e fresca, as beringelas aos quadrados, a folha de louro. Deixo repousar sobre o lume brando alguns instantes antes de colocar o resto da cebola e do tomate, assim como os espinafres, que, apesar de aparecerem a substituir as folhas de rama (impossíveis de encontrar fora de Angola), ainda assim quebram o galho.\n\nJá cheira a calulu², já consigo **viajar** até Benguela. Às vezes, pergunto-me como consigo resistir à distância, eu que nem sou de me entregar à saudade, que vivo bem sem o funge³, a bandeira gastronômica dos angolanos. Não sei responder e foi preciso implorarem-me para cozinhar algo tipicamente angolano para revisitar velhas receitas familiares que agora, tal como um álbum **de** fotografias, me trazem lugares, rostos, conversas que julgava perdidas.\n\nVocabulário:\n¹ Benguela: província de Angola, na África.\n² calulu: espécie de ensopado de peixe preparado com quiabo, abóbora, beringela, temperos e azeite de dendê.\n³ funge: pirão de farinha de mandioca ou milho com um caldo.",
+      "fonte": "Kalaf Epalanga. Minha pátria é a língua pretuguesa: Crônicas, 218. Adaptado. (Os destaques em negrito são os da prova, usados em questões diferentes.)"
+    },
+    {
+      "id": "t2",
+      "titulo": "Tira — O Melhor de Calvin",
+      "conteudo": "Quadro 1 — Calvin: “Presta atenção, Haroldo. Eu tenho uma bola cheia d’água e você não.”\nQuadro 2 — Calvin: “Consequentemente, eu tenho a superioridade. Sendo assim, você tem que fazer o que eu mando. O que você acha disso?”\nQuadro 3 — Haroldo: “Eu acho que vou pegar _______ galho e furar __________.”\nQuadro 4 — Calvin, encharcado: “O problema com a tecnologia de armamentos é que ela se torna obsoleta rápido demais.”",
+      "fonte": "Bill Waterson, “O Melhor de Calvin”. https://cultura.estadao.com.br/quadrinhos, 23.06.2026. Adaptado",
+      "imagem": "/img/vunesp-2026/tira-calvin.png",
+      "imagemAlt": "Tira em quatro quadros: Calvin segura um balão cheio de água e diz a Haroldo que por isso tem a superioridade; Haroldo diz que vai pegar um galho e furar o balão; no último quadro Calvin aparece encharcado."
+    },
+    {
+      "id": "t3",
+      "titulo": "Respeito entre nações",
+      "conteudo": "A Copa do Mundo é muito mais do que uma competição esportiva. A cada quatro anos, ela transforma o futebol em uma linguagem comum, capaz de ser compreendida por pessoas de diferentes países, culturas, religiões e formas de vida. Em um mundo cada vez mais marcado por disputas políticas, desigualdades econômicas e demonstrações de preconceito e separatismo, a competição oferece uma rara oportunidade de encontro simbólico entre as nações. Dentro e fora dos estádios, povos que muitas vezes se conhecem apenas por estereótipos passam a se observar, torcer, admirar e reconhecer uns aos outros.\n\nO futebol possui uma força especial porque combina simplicidade e emoção. Suas regras básicas permitem que crianças, trabalhadores, estudantes e idosos acompanhem o jogo com a mesma intensidade, **ainda que vivam** em realidades **muito** distintas. Durante a Copa, bandeiras, hinos e camisas nacionais expressam orgulho e pertencimento, mas também revelam a diversidade do planeta. O torcedor celebra sua própria identidade ao mesmo tempo em que entra em contato com a identidade do outro. Assim, a competição ajuda a mostrar que a diferença não precisa ser vista como ameaça: pode ser motivo de curiosidade, respeito e aprendizado.\n\nEsse entendimento entre as nações não significa ausência de rivalidade. Pelo contrário, a Copa do Mundo é feita de disputas intensas, vitórias inesquecíveis e derrotas dolorosas. No entanto, quando a rivalidade permanece no campo do jogo, ela se converte em uma forma civilizada de coexistência entre povos geográfica, cultural, historicamente distantes. Onde mais, não sendo em uma competição assim, é possível encontrar tunisianos e japoneses, belgas e iranianos, espanhóis e árabes, uruguaios e cabo-verdianos dividindo um mesmo espaço público? E conhecer histórias de atletas de países com os quais temos pouquíssimo contato — Jordânia, Curaçao, Nova Zelândia —, e ainda torcer por eles?\n\nSeleções se enfrentam segundo regras aceitas por todos, árbitros **medeiam** conflitos, atletas se cumprimentam ao final das partidas e torcedores compartilham espaços públicos. A mensagem simbólica é poderosa: é possível competir sem destruir, defender a própria história sem negar a humanidade do adversário.\n\nPor isso, o torneio tem valor para o entendimento entre as nações: ele mostra que a humanidade compartilha emoções básicas, como alegria, frustração, esperança e orgulho. Mostra também que as diferenças culturais podem conviver em uma mesma celebração global. Em tempos de fronteiras rígidas, crises diplomáticas e discursos de intolerância, o futebol recorda que o outro não é apenas rival, estrangeiro ou desconhecido; é alguém que também sofre, vibra e sonha. Nesse sentido, a Copa é uma metáfora do mundo possível: plural, competitivo, imperfeito, mas capaz de reconhecer no encontro entre povos uma oportunidade de respeito, diálogo e paz.",
+      "fonte": "Editorial. https://www.correiobraziliense.com.br/opiniao, 22.06.2026. Adaptado"
+    },
+    {
+      "id": "t4",
+      "titulo": "Versos de Tomás Antônio Gonzaga",
+      "conteudo": "Mas tendo tantos dotes de ventura,\nSó apreço lhes dou, gentil pastora,\nDepois que o teu afeto me assegura,\nQue queres do que tenho ser senhora;\nÉ bom, minha Marília, é bom ser dono\nDe um rebanho que cubra monte e prado;\nPorém, gentil pastora, o teu agrado\nVale mais que um rebanho e mais que um trono.\nGraças, Marília bela,\nGraças à minha estrela!\n\nOs teus olhos espalham luz divina,\nA quem a luz do sol em vão se atreve;\nPapoila ou rosa delicada e fina\nTe **cobre** as faces, que são cor da neve.\nOs teus cabelos são uns fios d’ouro;\nTeu lindo corpo bálsamo vapora.\nAh! não, não fez o céu, gentil pastora,\nPara a glória de amor igual tesouro!\nGraças, Marília bela,\nGraças à minha estrela!",
+      "fonte": "Tomás Antônio Gonzaga, Obras Completas"
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "numero": 1,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t1",
+      "enunciado": "Para o cronista, a preparação do calulu desencadeou",
+      "imagem": null,
+      "alternativas": {
+        "A": "a sua história adormecida, com resgate de certas tristezas vividas na infância.",
+        "B": "a sua resistência às lembranças, com o evidente desconforto para cozinhar.",
+        "C": "a sua memória afetiva, com reminiscências da vida pregressa em Benguela.",
+        "D": "a sua fragilidade emocional, com saudade e tristeza ao pensar em Benguela.",
+        "E": "a sua alegria, por preparar uma comida diferente da sua tradição familiar."
+      },
+      "correta": "C",
+      "justificativa": "Cozinhar o calulu o faz “viajar até Benguela” e as receitas, “tal como um álbum de fotografias”, trazem lugares, rostos e conversas: é memória afetiva. Não há menção a tristezas (A, D) — ele diz que “nem sou de me entregar à saudade”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 1"
+    },
+    {
+      "id": "q02",
+      "numero": 2,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto / comparação",
+      "textoId": "t1",
+      "enunciado": "Em seu relato, o cronista recorre a uma comparação para referir-se a uma ação na passagem:",
+      "imagem": null,
+      "alternativas": {
+        "A": "Começo por refogar metade de uma cebola picada em óleo de palma... (2º parágrafo)",
+        "B": "Não sei responder e foi preciso implorarem-me para cozinhar algo... (3º parágrafo)",
+        "C": "... ainda ontem me perguntaram; deve ser por causa do sotaque, ou da falta dele. (1º parágrafo)",
+        "D": "... tal qual um Avillez, manuseando a faca com a mestria de um samurai. (2º parágrafo)",
+        "E": "... há quanto tempo não vais a Angola?, qual foi a última vez que lá foste? (1º parágrafo)"
+      },
+      "correta": "D",
+      "justificativa": "“tal qual” e “com a mestria de um samurai” comparam o modo como ele manuseia a faca (uma ação) a um chef famoso e a um samurai. As demais passagens não têm comparação.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 2"
+    },
+    {
+      "id": "q03",
+      "numero": 3,
+      "disciplina": "portugues",
+      "assunto": "Sinônimos / sentido no contexto",
+      "textoId": "t1",
+      "enunciado": "Na passagem “... **encerrando** em si histórias de refeições **memoráveis** que duravam tardes inteiras.” (2º parágrafo), os termos destacados significam, correta e respectivamente:",
+      "imagem": null,
+      "alternativas": {
+        "A": "agregando; fictícias.",
+        "B": "fechando; bem-humoradas.",
+        "C": "contendo; inesquecíveis.",
+        "D": "terminando; melancólicas.",
+        "E": "desvirtuando; saudosas."
+      },
+      "correta": "C",
+      "justificativa": "As panelas “encerram em si” = contêm histórias; refeições “memoráveis” = dignas de memória, inesquecíveis. Pegadinha: “encerrar” também pode ser “terminar/fechar”, mas não neste contexto.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 3"
+    },
+    {
+      "id": "q04",
+      "numero": 4,
+      "disciplina": "portugues",
+      "assunto": "Sentido próprio e figurado",
+      "textoId": "t1",
+      "enunciado": "Assinale a alternativa em que o termo destacado está empregado em sentido figurado.",
+      "imagem": null,
+      "alternativas": {
+        "A": "... já consigo **viajar** até Benguela. (3º parágrafo)",
+        "B": "... há quanto tempo não vais a **Angola**? (1º parágrafo)",
+        "C": "A **receita** nunca me foi ensinada... (2º parágrafo)",
+        "D": "Tenho o **tacho** de boca larga... (2º parágrafo)",
+        "E": "... deve ser por causa do **sotaque**, ou da falta dele. (1º parágrafo)"
+      },
+      "correta": "A",
+      "justificativa": "Ele não se desloca de fato (“Sem sair do lugar”): “viajar” significa recordar, voltar em memória — sentido figurado. Os outros termos estão no sentido literal.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 4"
+    },
+    {
+      "id": "q05",
+      "numero": 5,
+      "disciplina": "portugues",
+      "assunto": "Pontuação",
+      "textoId": "t1",
+      "enunciado": "Considere as passagens:\n• A minha cultura! (1º parágrafo)\n• ... me trazem lugares, rostos, conversas que julgava perdidas. (3º parágrafo)\n\nO cronista recorre ao emprego do sinal de exclamação e ao emprego das vírgulas, correta e respectivamente, para",
+      "imagem": null,
+      "alternativas": {
+        "A": "questionar a própria cultura; fazer uma exemplificação.",
+        "B": "exaltar a cultura benguelense; fazer uma enumeração.",
+        "C": "indicar que busca uma nova cultura; fazer uma ressalva.",
+        "D": "ironizar a cultura benguelense; fazer uma explicação.",
+        "E": "mostrar-se distante da cultura de origem; fazer uma correção."
+      },
+      "correta": "B",
+      "justificativa": "A exclamação expressa entusiasmo/valorização da própria cultura; as vírgulas separam termos de mesma função em sequência (lugares, rostos, conversas) — enumeração.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 5"
+    },
+    {
+      "id": "q06",
+      "numero": 6,
+      "disciplina": "portugues",
+      "assunto": "Colocação pronominal, crase e conjunções",
+      "textoId": "t1",
+      "enunciado": "Sem prejuízo ao sentido do texto e em conformidade com a norma-padrão, na passagem “Afinal, de que sou feito?, **ainda ontem me perguntaram**; deve ser **por causa do** sotaque, ou **da** falta dele. Pode vos parecer disparatado e absurdo, **mas** a verdade é que me questionam várias vezes sobre a minha angolanidade...” (1º parágrafo), as expressões destacadas podem ser substituídas, respectivamente, por:",
+      "imagem": null,
+      "alternativas": {
+        "A": "perguntaram-me ainda ontem; pelo; pela; pois.",
+        "B": "me perguntaram ainda ontem; devido ao; a; porque.",
+        "C": "perguntaram-me ainda ontem; pelo; pela; segundo.",
+        "D": "perguntaram-me ainda ontem; devido ao; à; porém.",
+        "E": "me perguntaram ainda ontem; devido o; à; portanto."
+      },
+      "correta": "D",
+      "justificativa": "Na norma-padrão não se inicia oração com pronome oblíquo átono → “perguntaram-me”. “Por causa do” = “devido ao”; mantido o paralelismo, “ou da falta” vira “ou à falta” (devido a + a falta = crase). “Mas” é adversativa = “porém”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 6"
+    },
+    {
+      "id": "q07",
+      "numero": 7,
+      "disciplina": "portugues",
+      "assunto": "Preposições — relações de sentido",
+      "textoId": "t1",
+      "enunciado": "Considere as passagens:\n• ... a verdade é que me questionam várias vezes **sobre** a minha angolanidade: há quanto tempo não vais **a** Angola? (1º parágrafo)\n• ... comparando com aquelas velhas panelas pretas, calcinadas **de** tanto irem ao fogo... (2º parágrafo)\n• ... receitas familiares que agora, tal como um álbum **de** fotografias, me trazem lugares, rostos, conversas que julgava perdidas. (3º parágrafo)\n\nNo contexto em que estão empregadas, as preposições destacadas expressam, correta e respectivamente, sentidos de:",
+      "imagem": null,
+      "alternativas": {
+        "A": "finalidade, origem, causa e modo.",
+        "B": "posição, meio, consequência e assunto.",
+        "C": "matéria, lugar, consequência e meio.",
+        "D": "lugar, origem, consequência e lugar.",
+        "E": "assunto, lugar, causa e especificação."
+      },
+      "correta": "E",
+      "justificativa": "“sobre a angolanidade” = assunto; “vais a Angola” = lugar (destino); “calcinadas de tanto irem ao fogo” = causa; “álbum de fotografias” = especificação (que tipo de álbum).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 7"
+    },
+    {
+      "id": "q08",
+      "numero": 8,
+      "disciplina": "portugues",
+      "assunto": "Crase",
+      "textoId": "t1",
+      "enunciado": "O uso do acento indicativo da crase está em conformidade com a norma-padrão em:",
+      "imagem": null,
+      "alternativas": {
+        "A": "Sem sair do lugar, regressei à cidade de Benguela, através da cozinha.",
+        "B": "Começo à preparar o calulu refogando metade de uma cebola picada.",
+        "C": "Em relação à minhas velhas panelas pretas, meu tacho é bem reluzente.",
+        "D": "Pergunto-me como consigo ficar tão longe, eu que nem sinto à saudade.",
+        "E": "Não sabia responder direito à ninguém, até implorarem um prato angolano."
+      },
+      "correta": "A",
+      "justificativa": "Quem regressa, regressa a algum lugar; “a cidade” aceita artigo → “à cidade”. Não há crase antes de verbo (B), de palavra no plural com “a” singular (C), de objeto direto (D — sentir a saudade) nem de pronome indefinido “ninguém” (E).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 8"
+    },
+    {
+      "id": "q09",
+      "numero": 9,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de tira / humor",
+      "textoId": "t2",
+      "enunciado": "O efeito de humor da tira decorre do fato de",
+      "imagem": null,
+      "alternativas": {
+        "A": "o menino vivenciar na cena final exatamente o que ele já havia previsto que aconteceria.",
+        "B": "Haroldo consentir aos propósitos do menino, já que a tecnologia deste estava obsoleta.",
+        "C": "Haroldo não reconhecer a superioridade do menino e surpreendê-lo ao furar o balão.",
+        "D": "os dois amigos concordarem com a ideia de que entre eles ninguém tem mais poder.",
+        "E": "o menino declarar a sua superioridade, e Haroldo não entender o que ele queria dizer."
+      },
+      "correta": "C",
+      "justificativa": "Calvin acha que o balão d’água lhe dá superioridade, mas Haroldo simplesmente fura o balão e Calvin acaba encharcado — a quebra de expectativa gera o humor.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 9"
+    },
+    {
+      "id": "q10",
+      "numero": 10,
+      "disciplina": "portugues",
+      "assunto": "Pronomes demonstrativos e regência",
+      "textoId": "t2",
+      "enunciado": "De acordo com a norma-padrão, as lacunas do 3º quadrinho devem ser preenchidas, respectivamente, com:",
+      "imagem": null,
+      "alternativas": {
+        "A": "esse ... furar-na",
+        "B": "este ... o seu balão",
+        "C": "aquele ... este balão",
+        "D": "esse ... furar ela",
+        "E": "este... furar-lhe"
+      },
+      "correta": "B",
+      "justificativa": "Haroldo aponta o galho perto de si → “este galho”; o balão é de Calvin (o interlocutor) → “o seu balão”. “Furar” é transitivo direto: não aceita “lhe” (E); “furar ela” (D) é coloquial; “furar-na” (A) não existe (seria “furá-la”).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 10"
+    },
+    {
+      "id": "q11",
+      "numero": 11,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t3",
+      "enunciado": "As informações do texto permitem concluir corretamente que a Copa do Mundo",
+      "imagem": null,
+      "alternativas": {
+        "A": "incentiva a competitividade entre as diferentes nações, minando a oportunidade de que os povos se tratem com respeito, diálogo e paz.",
+        "B": "promove a aproximação entre diversos povos ao redor do planeta, apesar do espírito de competição e a despeito de disputas políticas.",
+        "C": "permite às pessoas de diferentes nacionalidades torcerem para times rivais, o que desencadeia crises diplomáticas entre os países.",
+        "D": "enaltece as diferenças culturais existentes ao redor do mundo, retificando a ideia de que as rivalidades são uma metáfora do mundo possível.",
+        "E": "globaliza a atenção das pessoas ao esporte alheia à atenção às emoções básicas, como alegria, frustração, esperança e orgulho."
+      },
+      "correta": "B",
+      "justificativa": "O editorial afirma que, mesmo num mundo de disputas políticas e com rivalidade esportiva, a Copa é “rara oportunidade de encontro simbólico entre as nações”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 11"
+    },
+    {
+      "id": "q12",
+      "numero": 12,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t3",
+      "enunciado": "No editorial, fica explícita a ideia de que",
+      "imagem": null,
+      "alternativas": {
+        "A": "a convivência solidária retira a essência do espetáculo que é o futebol.",
+        "B": "a intolerância no mundo vem amenizando graças ao domínio do futebol.",
+        "C": "o mundo está vivendo uma série de dissensões de naturezas diversas.",
+        "D": "os confrontos culturais vêm se impondo como maior problema do planeta.",
+        "E": "as rivalidades no campo acentuam as divergências existentes fora dele."
+      },
+      "correta": "C",
+      "justificativa": "O texto diz expressamente que o mundo está “cada vez mais marcado por disputas políticas, desigualdades econômicas e demonstrações de preconceito e separatismo” e cita “crises diplomáticas e discursos de intolerância” — dissensões (desacordos) de vários tipos.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 12"
+    },
+    {
+      "id": "q13",
+      "numero": 13,
+      "disciplina": "portugues",
+      "assunto": "Reescrita / sinônimos e antônimos",
+      "textoId": "t3",
+      "enunciado": "Assinale a alternativa em que a reescrita de passagem do texto afirma o contrário da versão original.",
+      "imagem": null,
+      "alternativas": {
+        "A": "... a Copa do Mundo é feita de disputas intensas, vitórias inesquecíveis e derrotas dolorosas. (3º parágrafo) → ... a Copa do Mundo é isenta de disputas intensas, vitórias inesquecíveis e derrotas dolorosas.",
+        "B": "A Copa do Mundo é muito mais do que uma competição esportiva. (1º parágrafo) → A Copa do Mundo vai além de uma mera competição esportiva.",
+        "C": "... a competição oferece uma rara oportunidade de encontro simbólico entre as nações. (1º parágrafo) → ... a competição oferece uma oportunidade incomum de encontro simbólico entre as nações.",
+        "D": "O futebol possui uma força especial porque combina simplicidade e emoção. (2º parágrafo) → O futebol possui uma força especial porque implica simplicidade com emoção.",
+        "E": "... é possível competir sem destruir, defender a própria história sem negar a humanidade do adversário. (4º parágrafo) → ... é possível rivalizar sem destruir, defender a própria história reconhecendo a humanidade do adversário."
+      },
+      "correta": "A",
+      "justificativa": "“Ser feita de” = conter; “ser isenta de” = não ter. A reescrita nega o original. Nas outras, o sentido é mantido (“rara” = “incomum”; “sem negar” = “reconhecendo”).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 13"
+    },
+    {
+      "id": "q14",
+      "numero": 14,
+      "disciplina": "portugues",
+      "assunto": "Conjunções e advérbios — reescrita",
+      "textoId": "t3",
+      "enunciado": "Sem prejuízo ao sentido original e em conformidade com a norma-padrão, na passagem “Suas regras básicas permitem que crianças, trabalhadores, estudantes e idosos acompanhem o jogo com a mesma intensidade, **ainda que vivam** em realidades **muito** distintas.” (2º parágrafo), as expressões destacadas podem ser substituídas, respectivamente, por:",
+      "imagem": null,
+      "alternativas": {
+        "A": "dado que vivem; bastantes.",
+        "B": "mesmo vivendo; minimamente.",
+        "C": "conforme vivessem; bem.",
+        "D": "apesar de viverem; grandemente.",
+        "E": "embora vivem; demais."
+      },
+      "correta": "D",
+      "justificativa": "“Ainda que” é concessiva = “apesar de” (+ infinitivo flexionado “viverem”); “muito”, advérbio de intensidade, = “grandemente”. Em E, “embora” exige subjuntivo (“embora vivam”); em A, “dado que” é causal e “bastantes” (adjetivo) não pode intensificar “distintas”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 14"
+    },
+    {
+      "id": "q15",
+      "numero": 15,
+      "disciplina": "portugues",
+      "assunto": "Regência verbal",
+      "textoId": "t3",
+      "enunciado": "A passagem “... o futebol recorda que o outro não é apenas rival, estrangeiro ou desconhecido...” (5º parágrafo) está reescrita em conformidade com a norma-padrão e sem prejuízo ao sentido original em:",
+      "imagem": null,
+      "alternativas": {
+        "A": "... o futebol faz as pessoas esquecerem de que o outro não é apenas rival, estrangeiro ou desconhecido...",
+        "B": "... o futebol não faz as pessoas lembrarem-se que o outro não é apenas rival, estrangeiro ou desconhecido...",
+        "C": "... o futebol não deixa as pessoas esquecerem de que o outro não é apenas rival, estrangeiro ou desconhecido...",
+        "D": "... o futebol faz as pessoas esquecerem-se que o outro não é apenas rival, estrangeiro ou desconhecido...",
+        "E": "... o futebol faz as pessoas lembrarem-se de que o outro não é apenas rival, estrangeiro ou desconhecido..."
+      },
+      "correta": "E",
+      "justificativa": "“Recordar” = fazer lembrar. Na norma-padrão: “lembrar-se DE algo” (pronominal pede preposição) ou “lembrar algo”. C mantém o sentido, mas “esquecer de” sem pronome contraria a norma-padrão (“esquecer algo” / “esquecer-se de algo”).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 15"
+    },
+    {
+      "id": "q16",
+      "numero": 16,
+      "disciplina": "portugues",
+      "assunto": "Verbo — conjugação",
+      "textoId": "t3",
+      "enunciado": "Assinale a alternativa em que a forma verbal destacada flexiona no Presente do Indicativo do mesmo modo que a destacada em “Seleções se enfrentam segundo regras aceitas por todos, árbitros **medeiam** conflitos...” (4º parágrafo).",
+      "imagem": null,
+      "alternativas": {
+        "A": "As equipes em jogo **deverão** valorizar a posse de bola.",
+        "B": "**Elogiariam** alguns jogadores, se soubessem seus nomes.",
+        "C": "Terminada a Copa, as pessoas **avaliarão** como foi o evento.",
+        "D": "Os telespectadores **ansiavam** pelo início da Copa do Mundo.",
+        "E": "No telão do estádio, **anunciavam** a substituição do jogador."
+      },
+      "correta": "D",
+      "justificativa": "“Mediar” segue o grupo M-A-R-I-O (mediar, ansiar, remediar, incendiar, odiar), que no presente do indicativo troca “i” por “ei” nas formas rizotônicas: medeio/medeiam, anseio/anseiam. Os outros verbos são regulares.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 16"
+    },
+    {
+      "id": "q17",
+      "numero": 17,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto literário (poema)",
+      "textoId": "t4",
+      "enunciado": "Nos versos lidos, constata-se que o eu lírico",
+      "imagem": null,
+      "alternativas": {
+        "A": "prefere observar o céu a amar Marília.",
+        "B": "exalta a beleza física da mulher amada.",
+        "C": "tece elogios à sua amada já morta.",
+        "D": "reclama à pastora pela desatenção a ele.",
+        "E": "recusa receber amor da gentil pastora."
+      },
+      "correta": "B",
+      "justificativa": "A segunda estrofe descreve e elogia olhos, faces, cabelos e corpo de Marília (“olhos espalham luz divina”, “cabelos são uns fios d’ouro”).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 17"
+    },
+    {
+      "id": "q18",
+      "numero": 18,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto literário (poema)",
+      "textoId": "t4",
+      "enunciado": "A leitura da primeira estrofe permite concluir corretamente que o eu lírico",
+      "imagem": null,
+      "alternativas": {
+        "A": "acredita ser pouco o que possui para que a gentil pastora Marília decida viver ao seu lado pela vida toda.",
+        "B": "abdicou de seu rebanho e de seu trono para poder ir em busca do amor verdadeiro da amada Marília.",
+        "C": "ficou tão feliz por receber um agrado de Marília que decidiu ofertar a ela tudo o que já tinha conquistado.",
+        "D": "reconhece o sentimento de amor de Marília como algo mais importante que a posse de bens materiais.",
+        "E": "deixou de ser feliz quando constatou que Marília estava de fato interessada nos seus bens e não no seu amor."
+      },
+      "correta": "D",
+      "justificativa": "“O teu agrado / Vale mais que um rebanho e mais que um trono”: o afeto de Marília vale mais que os bens.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 18"
+    },
+    {
+      "id": "q19",
+      "numero": 19,
+      "disciplina": "portugues",
+      "assunto": "Concordância verbal",
+      "textoId": "t4",
+      "enunciado": "Nos versos “Papoila ou rosa delicada e fina / Te **cobre** as faces, que são cor da neve.”, a forma verbal destacada deveria, obrigatoriamente, ser flexionada no plural se",
+      "imagem": null,
+      "alternativas": {
+        "A": "a expressão “cor da neve” antecedesse ao verbo “cobrir”.",
+        "B": "o substantivo “cor” fosse substituído por “cores”.",
+        "C": "a conjunção “ou” fosse substituída por “e”.",
+        "D": "a conjunção “e” fosse substituída por vírgula.",
+        "E": "a expressão “as faces” antecedesse o verbo “cobrir”."
+      },
+      "correta": "C",
+      "justificativa": "Sujeito composto ligado por “ou” com ideia de exclusão admite o singular. Ligado por “e” e anteposto ao verbo, o plural é obrigatório: “Papoila e rosa... te cobrem as faces”. “As faces” é objeto direto, não sujeito (E).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 19"
+    },
+    {
+      "id": "q20",
+      "numero": 20,
+      "disciplina": "portugues",
+      "assunto": "Pronome relativo e concordância nominal",
+      "textoId": "t4",
+      "enunciado": "Assinale a alternativa que apresenta informações de acordo com a norma-padrão e coerentes com a descrição feita de Marília pelo eu lírico.",
+      "imagem": null,
+      "alternativas": {
+        "A": "Marília, cuja a pele é macia, tem cútis brancos e cabelos escuros.",
+        "B": "Marília, que a pele é macia, tem cútis brancas e cabelos escuros.",
+        "C": "Marília, cuja a pele exala aroma suave, tem olhos e cútis brancas.",
+        "D": "Marília, cuja pele é bronzeada, tem olhos claro e cabelos louros.",
+        "E": "Marília, cuja pele é perfumada, tem cútis branca e cabelos louros."
+      },
+      "correta": "E",
+      "justificativa": "“Cujo” não admite artigo depois (“cuja a” está errado — A, C) e “que a pele” (B) é uso não padrão. Conteúdo: o corpo “bálsamo vapora” (perfumada), faces “cor da neve” (cútis branca), cabelos “fios d’ouro” (louros).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 20"
+    },
+    {
+      "id": "q21",
+      "numero": 21,
+      "disciplina": "matematica",
+      "assunto": "Frações — situação-problema",
+      "textoId": null,
+      "enunciado": "O saldo da conta bancária de Gilberto era R$ 0,00 em 30 de março de 2026. Esse saldo foi modificado de acordo com as movimentações descritas a seguir:\n1) Em 01.04.26, houve um depósito de R$ 1.800,00 a título de pagamento de salário, valor que corresponde a 2/3 do que Gilberto recebe mensalmente.\n2) Em 02.04.26, Gilberto utilizou 3/10 do que havia na conta para pagar a mensalidade do financiamento de sua casa.\n3) Em 15.04.26, houve o depósito da quantia restante que Gilberto recebe mensalmente como salário.\n4) Em 16.04.26, Gilberto usou 3/5 do saldo da conta para pagar o cartão de crédito.\n\nO saldo da conta bancária de Gilberto, após essas movimentações, é um valor entre",
+      "imagem": null,
+      "alternativas": {
+        "A": "R$ 800,00 e R$ 900,00.",
+        "B": "R$ 400,00 e R$ 500,00.",
+        "C": "R$ 700,00 e R$ 800,00.",
+        "D": "R$ 600,00 e R$ 700,00.",
+        "E": "R$ 500,00 e R$ 600,00."
+      },
+      "correta": "A",
+      "justificativa": "Salário: 1.800 ÷ 2/3 = 2.700. Após pagar 3/10: 1.800 × 0,7 = 1.260. Depósito do restante (900): 2.160. Após pagar 3/5: 2.160 × 2/5 = R$ 864,00.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 21"
+    },
+    {
+      "id": "q22",
+      "numero": 22,
+      "disciplina": "matematica",
+      "assunto": "MMC",
+      "textoId": null,
+      "enunciado": "Uma tia de Luciana a visita invariavelmente a cada 12 dias e sua sogra a visita, também invariavelmente, a cada 9 dias. No dia 1º de janeiro de 2026, tanto a tia de Luciana como a sua sogra a visitaram. A 5ª vez, nesse ano, que a tia e a sogra de Luciana a visitaram no mesmo dia aconteceu",
+      "imagem": null,
+      "alternativas": {
+        "A": "na 2ª quinzena de junho.",
+        "B": "na 1ª quinzena de maio.",
+        "C": "na 1ª quinzena de junho.",
+        "D": "na 2ª quinzena de abril.",
+        "E": "na 2ª quinzena de maio."
+      },
+      "correta": "E",
+      "justificativa": "MMC(12, 9) = 36. Coincidências: 1º/jan (1ª vez), +36, +72, +108, +144 dias (5ª vez). 1º/jan + 144 dias = dia 145 do ano = 25 de maio (2026 não é bissexto) → 2ª quinzena de maio.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 22"
+    },
+    {
+      "id": "q23",
+      "numero": 23,
+      "disciplina": "matematica",
+      "assunto": "Razão e proporção",
+      "textoId": null,
+      "enunciado": "A razão entre o número de competidores do grupo A e o número de competidores do grupo B é 5/4. Essa razão, 5/4, também ocorre entre o número de competidores do grupo B e o número de competidores do grupo C e ocorre também entre o número de competidores do grupo C e o número de competidores do grupo D. São 128 os competidores do grupo D e, sendo assim, o número total de competidores desses quatro grupos é",
+      "imagem": null,
+      "alternativas": {
+        "A": "738.",
+        "B": "608.",
+        "C": "610.",
+        "D": "642.",
+        "E": "746."
+      },
+      "correta": "A",
+      "justificativa": "C = 128 × 5/4 = 160; B = 160 × 5/4 = 200; A = 200 × 5/4 = 250. Total: 250 + 200 + 160 + 128 = 738.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 23"
+    },
+    {
+      "id": "q24",
+      "numero": 24,
+      "disciplina": "matematica",
+      "assunto": "Porcentagem",
+      "textoId": null,
+      "enunciado": "Uma loja de revenda de automóveis oferece um veículo com um desconto de R$ 18.000,00, desconto que equivale a 12% do preço original, se o pagamento for à vista. Se o veículo for pago em 3 parcelas iguais, a loja oferece um desconto de 5% sobre o preço original. A pessoa que comprar esse veículo, no plano de 3 parcelas iguais, pagará em cada parcela o valor de",
+      "imagem": null,
+      "alternativas": {
+        "A": "R$ 45.000,00.",
+        "B": "R$ 42.500,00.",
+        "C": "R$ 47.500,00.",
+        "D": "R$ 50.000,00.",
+        "E": "R$ 52.500,00."
+      },
+      "correta": "C",
+      "justificativa": "Preço original: 18.000 ÷ 0,12 = 150.000. Com 5% de desconto: 142.500. Cada parcela: 142.500 ÷ 3 = R$ 47.500,00.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 24"
+    },
+    {
+      "id": "q25",
+      "numero": 25,
+      "disciplina": "matematica",
+      "assunto": "Regra de três / proporcionalidade",
+      "textoId": null,
+      "enunciado": "Em uma fábrica de camisas, 3 funcionários qualificados já empacotaram 2.400 camisas de certo pedido. Para finalizar o pedido, outros 4 funcionários foram chamados para se juntarem aos 3 que tinham iniciado o serviço. Dentre esses 4 novos funcionários chamados, 3 também são funcionários qualificados e um deles é um aprendiz. Sabe-se que um funcionário qualificado empacota o mesmo número de camisas em um tempo determinado e o funcionário aprendiz empacota, nesse mesmo tempo, a metade desse número.\n\nPara finalizar o pedido, esses 7 funcionários trabalharam pelo mesmo tempo que os 3 primeiros trabalharam inicialmente. Nessa etapa de finalização, os 7 funcionários empacotaram um número de camisas igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "5.230.",
+        "B": "5.200.",
+        "C": "5.220.",
+        "D": "5.180.",
+        "E": "5.250."
+      },
+      "correta": "B",
+      "justificativa": "Cada qualificado empacotou 2.400 ÷ 3 = 800 no período. Agora são 6 qualificados (4.800) + 1 aprendiz (400) = 5.200.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 25"
+    },
+    {
+      "id": "q26",
+      "numero": 26,
+      "disciplina": "matematica",
+      "assunto": "Média aritmética simples",
+      "textoId": null,
+      "enunciado": "Em 1990, o casal Nereu e Dilma tinha, respectivamente, 23 e 21 anos de idade. Em 1995, esse casal já possuía um filho com 3 anos de idade. Passados alguns anos, em 2003, além do casal e do filho, a família tinha mais um componente, uma filha, que nesse ano já tinha 7 anos de idade.\n\nA média aritmética simples das idades dos quatro membros da família em 2003 excede a média aritmética simples das idades dos três membros da família em 1995 em",
+      "imagem": null,
+      "alternativas": {
+        "A": "1 ano.",
+        "B": "2 anos.",
+        "C": "4 anos.",
+        "D": "3 anos.",
+        "E": "0 anos."
+      },
+      "correta": "D",
+      "justificativa": "1995: 28 + 26 + 3 = 57 → média 19. 2003: 36 + 34 + 11 + 7 = 88 → média 22. Diferença: 3 anos.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 26"
+    },
+    {
+      "id": "q27",
+      "numero": 27,
+      "disciplina": "matematica",
+      "assunto": "Equação do 1º grau",
+      "textoId": null,
+      "enunciado": "Uma loja cobra um valor fixo de R$ 1.500,00 para a locação de uma van de turismo, acrescido de R$ 4,50 por quilômetro rodado. Um grupo alugou essa van e pagou pela locação R$ 2.332,50.\n\nO número de quilômetros rodados nessa locação é um número entre",
+      "imagem": null,
+      "alternativas": {
+        "A": "182 e 186.",
+        "B": "186 e 190.",
+        "C": "178 e 182.",
+        "D": "174 e 178.",
+        "E": "170 e 174."
+      },
+      "correta": "A",
+      "justificativa": "1.500 + 4,5x = 2.332,50 → 4,5x = 832,50 → x = 185 km.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 27"
+    },
+    {
+      "id": "q28",
+      "numero": 28,
+      "disciplina": "matematica",
+      "assunto": "Sistema de equações do 1º grau",
+      "textoId": null,
+      "enunciado": "Em uma mesma padaria, Fabiana comprou 2 empadas e 1 brigadeiro e pagou por eles R$ 31,00; Gilda comprou 3 empadas e 5 brigadeiros e pagou ao todo R$ 71,00; e Haroldo comprou 4 empadas e 16 brigadeiros e pagou por eles a quantia de",
+      "imagem": null,
+      "alternativas": {
+        "A": "R$ 158,00.",
+        "B": "R$ 151,00.",
+        "C": "R$ 155,00.",
+        "D": "R$ 149,00.",
+        "E": "R$ 160,00."
+      },
+      "correta": "E",
+      "justificativa": "2e + b = 31 → b = 31 − 2e. 3e + 5(31 − 2e) = 71 → −7e = −84 → e = 12, b = 7. Haroldo: 4 × 12 + 16 × 7 = 48 + 112 = R$ 160,00.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 28"
+    },
+    {
+      "id": "q29",
+      "numero": 29,
+      "disciplina": "matematica",
+      "assunto": "Sistema métrico — tempo / média",
+      "textoId": null,
+      "enunciado": "A duração de três partidas de tênis foram, respectivamente, 1 hora e 54 minutos, 2 horas e 32 minutos e 4 horas e 7 minutos.\n\nA partida mais longa superou a média aritmética simples dos tempos de duração das outras duas partidas em",
+      "imagem": null,
+      "alternativas": {
+        "A": "1h 35min.",
+        "B": "1h 47min.",
+        "C": "1h 54min.",
+        "D": "1h 13min.",
+        "E": "1h 28min."
+      },
+      "correta": "C",
+      "justificativa": "Outras duas: 114 min e 152 min → média 133 min. Mais longa: 247 min. 247 − 133 = 114 min = 1h 54min.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 29"
+    },
+    {
+      "id": "q30",
+      "numero": 30,
+      "disciplina": "matematica",
+      "assunto": "Sistema métrico — capacidade",
+      "textoId": null,
+      "enunciado": "Em um vasilhame cuja capacidade é de 3,2 L foram colocados meio litro de água comum, 350 mL de suco de laranja e ainda 1.250 mL de água gaseificada.\n\nA capacidade desse vasilhame não ocupada por essa mistura é igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "10% menos do que um litro.",
+        "B": "10% a mais do que um litro.",
+        "C": "20% a mais do que um litro.",
+        "D": "exatamente um litro.",
+        "E": "20% menos do que um litro."
+      },
+      "correta": "B",
+      "justificativa": "Mistura: 500 + 350 + 1.250 = 2.100 mL. Livre: 3.200 − 2.100 = 1.100 mL = 1 L + 10%.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 30"
+    },
+    {
+      "id": "q31",
+      "numero": 31,
+      "disciplina": "matematica",
+      "assunto": "Tabelas e gráficos",
+      "textoId": null,
+      "enunciado": "A tabela a seguir mostra o número de veículos vendidos pelo vendedor Cristiano nos primeiros seis meses de 2026:\n\nVENDAS MENSAIS DO CRISTIANO\nJaneiro: 12 | Fevereiro: 17 | Março: 8 | Abril: 13 | Maio: 2 | Junho: 8\n\nO gráfico de colunas que indica o número de vendas acumuladas, mês a mês, realizadas pelo vendedor Cristiano no primeiro semestre de 2026 é: (os cinco gráficos estão na figura; os valores das colunas estão transcritos nas alternativas)",
+      "imagem": "/img/vunesp-2026/q31-graficos.png",
+      "imagemAlt": "Cinco gráficos de colunas, um para cada alternativa, com os valores transcritos nas alternativas.",
+      "alternativas": {
+        "A": "Gráfico (A): Jan 29 · Fev 17 · Mar 27 · Abr 47 · Mai 51 · Jun 59",
+        "B": "Gráfico (B): Jan 12 · Fev 17 · Mar 8 · Abr 13 · Mai 2 · Jun 8",
+        "C": "Gráfico (C): Jan 12 · Fev 29 · Mar 38 · Abr 50 · Mai 52 · Jun 60",
+        "D": "Gráfico (D): Jan 12 · Fev 29 · Mar 37 · Abr 50 · Mai 52 · Jun 60",
+        "E": "Gráfico (E): Fev 17 · Abr 13 · Jan 12 · Mar 8 · Jun 8 · Mai 2"
+      },
+      "correta": "D",
+      "justificativa": "Acumulado: 12; 12+17 = 29; 29+8 = 37; 37+13 = 50; 50+2 = 52; 52+8 = 60. Pegadinha: C traz 38 em março. B mostra as vendas mensais (não acumuladas).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 31"
+    },
+    {
+      "id": "q32",
+      "numero": 32,
+      "disciplina": "matematica",
+      "assunto": "Geometria — Pitágoras e perímetro",
+      "textoId": null,
+      "enunciado": "A figura a seguir representa o pátio de uma oficina, no formato do pentágono ABCFG, sendo D e E pontos sobre o lado CF desse pátio. Algumas medidas são fornecidas: AB = 20 m; CD = 5 m; EF = 6 m; FG = 10 m; AG = 4 m. (ABDE é um retângulo; os ângulos em A, B, D e E são retos.)\n\nO perímetro desse pátio, demarcado pelo polígono ABCFG, é igual a",
+      "imagem": "/img/vunesp-2026/q32-patio.png",
+      "imagemAlt": "Pentágono ABCFG: retângulo ABDE no centro, triângulo retângulo BDC à direita e triângulo retângulo EFG à esquerda, com G sobre o lado AE.",
+      "alternativas": {
+        "A": "82 m.",
+        "B": "78 m.",
+        "C": "86 m.",
+        "D": "94 m.",
+        "E": "98 m."
+      },
+      "correta": "B",
+      "justificativa": "Triângulo EFG: EF = 6, FG = 10 → EG = 8 (Pitágoras). Altura AE = 4 + 8 = 12 = BD. Triângulo BDC: BD = 12, CD = 5 → BC = 13. CF = 5 + 20 + 6 = 31. Perímetro: 20 + 13 + 31 + 10 + 4 = 78 m.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 32"
+    },
+    {
+      "id": "q33",
+      "numero": 33,
+      "disciplina": "matematica",
+      "assunto": "Geometria — área e razão",
+      "textoId": null,
+      "enunciado": "(Mesma figura da questão 32: pentágono ABCFG; AB = 20 m; CD = 5 m; EF = 6 m; FG = 10 m; AG = 4 m.)\n\nAs regiões do pátio delimitadas pelos triângulos BCD e EFG são áreas cobertas e a região delimitada pelo retângulo ABDE é uma área descoberta. A razão entre o total dessas áreas cobertas e a área descoberta é igual a",
+      "imagem": "/img/vunesp-2026/q32-patio.png",
+      "imagemAlt": "Pentágono ABCFG: retângulo ABDE no centro, triângulo retângulo BDC à direita e triângulo retângulo EFG à esquerda, com G sobre o lado AE.",
+      "alternativas": {
+        "A": "9/40",
+        "B": "9/20",
+        "C": "1/5",
+        "D": "3/10",
+        "E": "5/27"
+      },
+      "correta": "A",
+      "justificativa": "Altura = 12 (ver questão 32). Retângulo: 20 × 12 = 240. BCD: 5 × 12 ÷ 2 = 30. EFG: 6 × 8 ÷ 2 = 24. Cobertas: 54. Razão: 54/240 = 9/40.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 33"
+    },
+    {
+      "id": "q34",
+      "numero": 34,
+      "disciplina": "matematica",
+      "assunto": "Raciocínio lógico — sequências",
+      "textoId": null,
+      "enunciado": "Considere a sequência de números inteiros, criada com um padrão lógico matemático:\n\n1; 4; −2; −8; 4; 16; −8; −32; 16; 64; …\n\nSejam X o 11º e Y o 12º elementos dessa sequência, o resultado da expressão numérica: Y − X ÷ 2 é igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "−48.",
+        "B": "−80.",
+        "C": "−32.",
+        "D": "−112.",
+        "E": "−144."
+      },
+      "correta": "D",
+      "justificativa": "Posições ímpares: 1, −2, 4, −8, 16, −32 (× −2) → X = −32. Cada termo par é 4 vezes o anterior → Y = −128. Y − X ÷ 2 = −128 − (−16) = −112 (a divisão vem antes da subtração).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 34"
+    },
+    {
+      "id": "q35",
+      "numero": 35,
+      "disciplina": "matematica",
+      "assunto": "Raciocínio lógico — conjuntos",
+      "textoId": null,
+      "enunciado": "Foi feita uma enquete perguntando quem havia visto um ou mais de um desses três filmes clássicos: E o Vento Levou, O Poderoso Chefão e O Silêncio dos Inocentes.\n\nNessa enquete, 93 pessoas haviam assistido ao filme E o Vento Levou, 72 pessoas haviam visto O Poderoso Chefão e 89 pessoas confirmaram ter visto o filme O Silêncio dos Inocentes. A enquete apurou também que 53 dessas pessoas haviam assistido aos três filmes, que 15 dessas pessoas assistiram apenas a E o Vento Levou e O Silêncio dos Inocentes, e que as demais pessoas assistiram apenas a um desses filmes.\n\nCom essas informações, é correto afirmar que o número de pessoas que assistiram apenas a um desses filmes é igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "68.",
+        "B": "133.",
+        "C": "94.",
+        "D": "180.",
+        "E": "65."
+      },
+      "correta": "E",
+      "justificativa": "Só E o Vento Levou: 93 − 53 − 15 = 25. Só O Poderoso Chefão: 72 − 53 = 19. Só O Silêncio dos Inocentes: 89 − 53 − 15 = 21. Total: 25 + 19 + 21 = 65.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 35"
+    },
+    {
+      "id": "q36",
+      "numero": 36,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História Geral — Primeira Guerra Mundial",
+      "textoId": null,
+      "enunciado": "Vencida a guerra, cabia agora aos aliados conquistar a paz. Os horrores da guerra tecnológica, então consubstanciada nos aviões de combate, na artilharia pesada e na guerra química, responsáveis por 8 milhões de mortos e 20 milhões de mutilados, fizeram com que os povos do mundo inteiro tivessem a esperança de que o primeiro conflito mundial fora “a guerra para acabar com todas as guerras”. Uma razão, pelo menos, existia para tal esperança: no dia 8 de janeiro de 1918, o presidente dos Estados Unidos Wilson, alegando que a participação norte-americana no conflito só se justificaria pela busca de uma paz justa que suprimisse para sempre as causas de novas guerras, enviou ao Congresso de seu país um programa constituído de catorze itens, os famosos 14 pontos de Wilson.\n(Luiz Cesar B. Rodrigues, A Primeira Guerra Mundial. Adaptado)\n\nÉ correto afirmar que os 14 pontos de Wilson",
+      "imagem": null,
+      "alternativas": {
+        "A": "incorporaram-se integralmente ao Tratado de Versalhes e aos acordos subsequentes, porque atendiam às principais demandas territoriais das nações vitoriosas, assim como das forças derrotadas, sobretudo dos Impérios Alemão e Turco.",
+        "B": "preconizavam a aplicação do “princípio das nacionalidades” em relação à autonomia dos povos da Áustria-Hungria e à criação de uma Polônia independente, habitada por uma população de origem indiscutivelmente polonesa e com pleno acesso ao mar.",
+        "C": "receberam a oposição italiana, mas o imediato apoio das diplomacias francesa e britânica, ambas preocupadas em estabelecer uma Europa com equilíbrio de poder, a partir da ideia de que a guerra deveria ser considerada sem vencidos e sem vencedores.",
+        "D": "significaram a primeira grande crise institucional na recém-criada Liga das Nações, porque a Alemanha e a França entendiam que a participação dos Estados Unidos nas discussões dos acordos de paz era ilegítima por ferir a soberania europeia.",
+        "E": "defendiam rigorosas punições militares, territoriais e financeiras a todas as nações envolvidas no conflito e não apenas à Alemanha e à Áustria-Hungria, conforme defesa intransigente dos diplomatas belgas, britânicos e franceses na Conferência de Paris."
+      },
+      "correta": "B",
+      "justificativa": "Os 14 pontos defendiam autodeterminação dos povos (autonomia dos povos austro-húngaros, Polônia independente com acesso ao mar — ponto 13), além de “paz sem vencedores”. Foram em grande parte ignorados em Versalhes (A errada) por França e Reino Unido, que queriam punir a Alemanha (C, E erradas). A Liga das Nações surgiu depois (D).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 36"
+    },
+    {
+      "id": "q37",
+      "numero": 37,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História Geral — nazifascismo e Segunda Guerra",
+      "textoId": null,
+      "enunciado": "A situação internacional ficou mais tensa quando a Itália iniciou, em maio de 1936, a invasão da Etiópia. A Liga das Nações registrou um pálido protesto, enquanto a Alemanha deu total apoio a Mussolini. Dessa forma, começava-se a selar uma aliança entre a Itália fascista e a Alemanha nazista. Essa aliança se completou a partir de meados de 1936, durante a Guerra Civil Espanhola.\n(Pedro Tota, “Segunda Guerra Mundial”. Em: Demétrio Magnoli, História das guerras)\n\nHá historiadores que consideram a Guerra Civil Espanhola como uma espécie de ensaio da Segunda Guerra porque",
+      "imagem": null,
+      "alternativas": {
+        "A": "o governo republicano espanhol, comandado por liberais conservadores, contou com apoio militar e financeiro das forças nazifascistas para evitar o sucesso de uma revolução social no país, provocada por partidos progressistas e anarquistas.",
+        "B": "os exércitos britânico e francês organizaram a defesa da República espanhola, associados às Brigadas Internacionais e, dessa forma, foi possível conter o avanço nazifascista na Espanha, onde o franquismo foi derrotado.",
+        "C": "as forças conservadoras franquistas receberam o apoio militar da Alemanha e da Itália, enquanto os republicanos foram ajudados pela União Soviética, e as armas testadas no conflito espanhol foram utilizadas na Segunda Guerra.",
+        "D": "o conflito espanhol reproduziu as mesmas disputas que ocorreram na Segunda Guerra, na qual as forças do capitalismo liberal confrontaram-se com as nações praticantes do chamado socialismo real, caso da União Soviética.",
+        "E": "os acordos diplomáticos assinados entre as principais potências europeias, especialmente Alemanha e Grã-Bretanha, definiram que a Espanha era uma nação neutra e não poderia ser invadida, o que não foi respeitado pelos britânicos."
+      },
+      "correta": "C",
+      "justificativa": "Franco recebeu apoio de Hitler e Mussolini (ex.: bombardeio de Guernica pela Legião Condor); os republicanos, da URSS. Táticas e armas foram testadas ali. Britânicos e franceses adotaram a “não intervenção” (B errada) e Franco venceu.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 37"
+    },
+    {
+      "id": "q38",
+      "numero": 38,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História Geral — Guerra Fria",
+      "textoId": null,
+      "enunciado": "A propaganda anticomunista foi produzida em muitos países alinhados aos Estados Unidos ou que estavam sob sua hegemonia. A propaganda capitalista e anticomunista exaltava a liberdade de expressão, as facilidades de consumo e as oportunidades de enriquecimento proporcionadas pelo capitalismo. Em contrapartida, denunciava que no comunismo não havia liberdade, o Estado comunista controlava tudo e tomava as terras e casas.\n(Joelza Ester Domingues, “A propaganda ideológica da Guerra Fria em 14 cartazes da época”. Blog: Ensinar História. Acesso em 19.06.2026. Adaptado)\n\nA propaganda soviética, por sua vez,",
+      "imagem": null,
+      "alternativas": {
+        "A": "ressaltava que a economia comunista era planificada, condição que evitava crises econômicas e oscilações financeiras tão comuns nos países capitalistas.",
+        "B": "condenava as nações do Primeiro Mundo pela planificação estatal da economia, bem como pelo inchaço e uso abusivo da máquina do Estado.",
+        "C": "considerava que a liberdade econômica presente no capitalismo era ilusória porque os preços, em geral, eram determinados pelo próprio Estado burguês.",
+        "D": "apontava o capitalismo como responsável pelas graves crises econômicas, com dimensões globais, ocorridas ao longo dos anos 1950 e 1960.",
+        "E": "destacava o frágil desenvolvimento tecnológico dos países capitalistas, principalmente por estes estarem em desvantagem na corrida espacial."
+      },
+      "correta": "A",
+      "justificativa": "A propaganda soviética valorizava a economia planificada (planos quinquenais) como imune às crises cíclicas do capitalismo. Planificação era característica soviética, não do Primeiro Mundo (B); os anos 1950–60 foram de crescimento no Ocidente (D).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 38"
+    },
+    {
+      "id": "q39",
+      "numero": 39,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — Era Vargas",
+      "textoId": null,
+      "enunciado": "Em relação aos investimentos políticos mobilizados, pode-se ver que a figura de Vargas começa a ser mais sistematicamente trabalhada, como o modelo exemplar de presidente, quando ele é ainda o chefe do Governo Provisório (1930 – 1934) e o candidato à eleição indireta, realizada pela Assembleia Nacional Constituinte, em 1934. Foi nessa ocasião e com o objetivo de divulgar os feitos da Revolução de 1930 e de seu maior líder que foi criado o programa radiofônico A Voz do Brasil, existente até hoje. A partir daí, a propaganda em torno do nome de Vargas e das realizações de seu governo não pararam de aumentar, em quantidade e qualidade. Entretanto, foi só após o golpe do Estado Novo, em novembro de 1937, que a preocupação com a construção do mito Vargas chegou a seu auge.\n(Ângela de Castro Gomes, “Vargas exemplar”. Em: Luciano Figueiredo (org.), História do Brasil para ocupados)\n\nTal construção mítica veio, entre outras formas, por meio",
+      "imagem": null,
+      "alternativas": {
+        "A": "da formação e atuação da Juventude Brasileira, movimento criado e dirigido pela Igreja Católica, que organizava eventos públicos de apoio aos princípios centrais do estadonovismo, como o culto à personalidade de Getúlio Vargas.",
+        "B": "do controle dos conteúdos escolares oferecidos para a Educação Básica, que deixou de ser uma atribuição do Ministério da Educação e Saúde, passando a ser uma atribuição exclusiva do Ministério da Justiça e do próprio presidente Vargas.",
+        "C": "da realização de grandes eventos nos quais Getúlio Vargas discursava para a população, tendo ampla cobertura da imprensa escrita e falada, como ocorria no Dia do Trabalho e no 10 de Novembro, quando se comemorava a instalação do Estado Novo.",
+        "D": "da fidelidade política que todos os funcionários públicos deveriam oferecer ao presidente Vargas, filiando-se ao partido fundado por ele, o PTB, participando ativamente da vida sindical e contribuindo para o fortalecimento da previdência oficial.",
+        "E": "da estatização generalizada dos meios de comunicação, que estabeleceu que as emissoras radiofônicas e a imprensa escrita passassem a ter suas administrações e produção de conteúdos sob o poder do Departamento de Imprensa e Propaganda."
+      },
+      "correta": "C",
+      "justificativa": "As grandes festas cívicas (1º de Maio em São Januário, 10 de Novembro) com discursos de Vargas e cobertura do rádio e da imprensa foram peças centrais do culto ao presidente. A Juventude Brasileira era estatal, não da Igreja (A); o PTB só surgiu em 1945 (D); o DIP censurava, mas não estatizou toda a mídia (E).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 39"
+    },
+    {
+      "id": "q40",
+      "numero": 40,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — Constituições republicanas (1891)",
+      "textoId": null,
+      "enunciado": "Em junho de 1890, foram convocadas as eleições para a Assembleia Constituinte, que, em poucos meses, elaborou uma nova Constituição, não sem debates e divisões internas. A primeira Constituição republicana do Brasil aboliu as “instituições monárquicas” criticadas por todas as correntes republicanas. Além disso, as províncias foram transformadas em estados, com maiores poderes administrativos, comparando-se ao período do regime deposto. Exemplo dessa autonomia estava na gestão tributária.\n(Marcos Napolitano, História do Brasil República: da queda da Monarquia ao fim do Estado Novo. Adaptado)\n\nAssinale a alternativa que exemplifica a citada autonomia com maiores poderes administrativos dos estados.",
+      "imagem": null,
+      "alternativas": {
+        "A": "A política fiscal precipitou uma grave crise econômico-financeira que atingiu, essencialmente, os estados mais ricos. Nesse processo, não existiam recursos por parte do governo federal. Dessa forma, a começar por São Paulo, muitos estados contraíram empréstimos externos.",
+        "B": "Os estados mais ricos da União – São Paulo, Minas Gerais e Bahia – eram responsáveis pelo custeio da administração federal. Essa dependência financeira gerava domínio político desses estados. No início dos anos 1910, foi necessária uma reforma fiscal.",
+        "C": "Os governos de São Paulo e Rio Grande do Sul não conseguiam arrecadar o suficiente para cobrir os seus custos de administração. Essa condição os obrigou a contrair empréstimos junto ao governo federal. Essa dependência econômica provocou intervenções federais nestes estados.",
+        "D": "Os estados da Bahia e de Pernambuco, os principais exportadores brasileiros, detinham importante prestígio político em nível federal. Essa condição aumentou a rivalidade com São Paulo. Este estado precisava de recursos federais para o seu incremento industrial.",
+        "E": "Os governos estaduais ficavam com as rendas geradas pelos impostos sobre a exportação de produtos, enquanto a União ficava com as rendas geradas pela importação. As primeiras eram maiores que as segundas. Esse arranjo fiscal favorecia os estados agroexportadores, como São Paulo."
+      },
+      "correta": "E",
+      "justificativa": "A Constituição de 1891 deu aos estados o imposto de exportação (arts. 9º e 7º): estados cafeeiros como São Paulo ganharam enorme autonomia financeira — base do federalismo da Primeira República.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 40"
+    },
+    {
+      "id": "q41",
+      "numero": 41,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — período militar",
+      "textoId": null,
+      "enunciado": "Em outubro de 1965, realizaram-se eleições diretas em onze estados. A esta altura, grande parte do entusiasmo pela revolução, entre seus próprios adeptos, tinha declinado. Apesar do veto a determinados candidatos por parte da chamada linha-dura das Forças Armadas, a oposição triunfou em estados importantes, a exemplo da Guanabara, Minas Gerais, Mato Grosso e Santa Catarina. O resultado das urnas alarmou os meios militares. Os grupos de linha-dura, adversários dos castelistas, viram nele a prova de que o governo era muito complacente com seus inimigos.\n(Boris Fausto, História do Brasil. Adaptado)\n\nPressionado pelos grupos de linha-dura, o presidente Castelo Branco decretou",
+      "imagem": null,
+      "alternativas": {
+        "A": "uma lei que oferecia anistia política aos presos políticos condenados por ações contra o regime instituído em 1964, desde que não se tratasse de crimes contra a vida ou da formação de partidos políticos extremistas.",
+        "B": "o Ato Institucional nº 5 (AI–5), que possibilitou prerrogativas ao presidente da República, tais como cassar mandatos populares e influenciar na nomeação de bispos católicos.",
+        "C": "a Lei de Segurança Nacional, legislação que trouxe muitas barreiras para que houvesse manifestações públicas com críticas ao regime vigente, assim como a proibição de partidos políticos.",
+        "D": "o Ato Institucional nº 2 (AI–2), que estabeleceu em definitivo que a eleição para presidente e vice-presidente da República seria realizada pela maioria absoluta do Congresso Nacional, em sessão pública e votação nominal.",
+        "E": "o Ato Institucional nº 1 (AI–1), que permitia ao presidente da República elaborar e promulgar uma nova Carta Constitucional, além de extinguir todos os partidos políticos e substituí-los pelo bipartidarismo."
+      },
+      "correta": "D",
+      "justificativa": "Em 27/10/1965, Castelo Branco baixou o AI-2: eleição indireta para presidente pelo Congresso e extinção dos partidos (levando ao bipartidarismo ARENA × MDB). O AI-5 é de 1968 (Costa e Silva); o AI-1 é de abril de 1964; a anistia é de 1979.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 41"
+    },
+    {
+      "id": "q42",
+      "numero": 42,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — geopolítica e globalização (BRICS)",
+      "textoId": null,
+      "enunciado": "Os membros do BRICS desempenham um papel importante nas redes globais de comércio. Além de grandes exportadores e importadores, mantêm intenso intercâmbio entre si, o que evidencia a cooperação econômica entre esses membros. Com exceção da Índia, os países do BRICS são exportadores de recursos naturais e energéticos para a China. Todos os outros países que atualmente integram o grupo dependem do comércio com ela.\n(Alice Noujaim, Beatriz Kipnis, Isabel Penz (Orgs.). Cadernos Vale a Pena Perguntar: BRICS e a Nova Governança Global, 2025. Adaptado)\n\nNo caso brasileiro, é preocupante que a nossa pauta exportadora seja tão concentrada em um único país e em um único produto, qual seja:",
+      "imagem": null,
+      "alternativas": {
+        "A": "o café.",
+        "B": "a carne.",
+        "C": "a madeira bruta.",
+        "D": "o petróleo bruto.",
+        "E": "a soja."
+      },
+      "correta": "E",
+      "justificativa": "A soja em grão é o principal produto exportado pelo Brasil, e a China é de longe o maior comprador.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 42"
+    },
+    {
+      "id": "q43",
+      "numero": 43,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — globalização e trabalho",
+      "textoId": null,
+      "enunciado": "A globalização possibilitou um crescimento econômico em larga escala em vários países e intensificou a velocidade na transferência de capitais, decorrentes do advento das comunicações e da internet. Nesse contexto, surgiram empresas digitais, como as startups e plataformas de aplicativos, que criaram um novo modelo de negócios, impulsionando o desenvolvimento econômico e tecnológico, mas também ampliando desafios relacionados à precarização do trabalho. Uma das principais mudanças para o trabalhador é a possibilidade de utilização de plataformas digitais, via smartphones, como meio de realização do trabalho. Esse cenário evidencia um processo de flexibilização e precarização das condições de trabalho – características da chamada uberização –, decorrente da ausência de regulamentação específica dessa atividade. O problema é que os trabalhadores que atuam por meio dessas plataformas para exercer suas atividades, acabam renunciando aos direitos trabalhistas previstos no ordenamento jurídico brasileiro, para auferir renda e garantir sua sobrevivência e a de seus dependentes.\n(Celina Naconeski, Marco Antônio César Villatore, Thierry Gihachi Izuta. A globalização e a “uberização” do trabalho. Revista Humanidades e Inovação. Adaptado)\n\nO texto faz referência a um fenômeno diretamente relacionado à globalização e ao avanço tecnológico, que tem gerado mudanças nos modelos de negócios, nas formas de produção, nos padrões de crescimento, nos mercados de trabalho e no futuro do trabalho, conhecido como",
+      "imagem": null,
+      "alternativas": {
+        "A": "Quarta Revolução Industrial ou Indústria 4.0.",
+        "B": "Big data ou Revolução Técnico-Científico-Informacional.",
+        "C": "Inteligência Artificial ou Sociedade da Informação.",
+        "D": "Terceira Revolução Industrial ou Aprendizado de Máquina.",
+        "E": "Internet das Coisas ou Conexão em Rede."
+      },
+      "correta": "A",
+      "justificativa": "A Quarta Revolução Industrial (Indústria 4.0) é o fenômeno amplo de digitalização que transforma produção, negócios e trabalho (plataformas, uberização). As outras alternativas misturam tecnologias específicas (big data, IA, IoT) com conceitos de outras fases.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 43"
+    },
+    {
+      "id": "q44",
+      "numero": 44,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — problemas ambientais",
+      "textoId": null,
+      "enunciado": "Em regiões afetadas por intensa poluição atmosférica, como os grandes centros urbanos, a fuligem e os gases poluentes lançados pelas chaminés das fábricas e pelo escapamento dos veículos automotores tendem a se dispersar por meio de correntes de ar ascendentes. Em dias mais frios, com baixas temperaturas e pouco vento, típicos do outono e do inverno, a ausência de corrente de ar dificulta a dispersão dos poluentes atmosféricos. Nessa situação, o ar em contato com a superfície mais fria também se resfria, ficando aprisionado pela camada de ar mais quente acima, o que impede a dispersão dos poluentes atmosféricos. Esse processo caracteriza\n(Rogério Martinez, Wanessa Garcia. Contato Geografia, 2016. Adaptado)",
+      "imagem": null,
+      "alternativas": {
+        "A": "uma dinâmica climática.",
+        "B": "uma inversão térmica.",
+        "C": "um processo adiabático.",
+        "D": "um aquecimento global.",
+        "E": "uma radiação ultravioleta."
+      },
+      "correta": "B",
+      "justificativa": "Inversão térmica: camada de ar frio fica presa sob ar quente, impedindo a subida e a dispersão dos poluentes — comum no inverno em São Paulo.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 44"
+    },
+    {
+      "id": "q45",
+      "numero": 45,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — relevo",
+      "textoId": null,
+      "enunciado": "As formas de relevo criadas pelas forças do interior da Terra são constantemente modificadas pela atuação de\n(Lygia Terra, Raul Borges Guimarães, Regina Araújo. Moderna plus – Geografia, 2024)",
+      "imagem": null,
+      "alternativas": {
+        "A": "epirogenia ou orogenia.",
+        "B": "sismo ou abalos sísmicos.",
+        "C": "fraturamentos ou atividade vulcânica.",
+        "D": "movimentos tectônicos ou diastrofismo.",
+        "E": "agentes externos ou exógenos."
+      },
+      "correta": "E",
+      "justificativa": "O relevo é criado por agentes internos (endógenos: tectonismo, vulcanismo) e modelado por agentes externos (exógenos: chuva, vento, rios, seres vivos). As demais alternativas citam só agentes internos.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 45"
+    },
+    {
+      "id": "q46",
+      "numero": 46,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — clima e impactos ambientais",
+      "textoId": null,
+      "enunciado": "No ano de 2024, foram registradas anomalias de precipitação positivas de +400mm no leste do Brasil e no estado do Rio Grande do Sul. Entre abril e maio de 2024, esse excesso de chuva provocou inundações sem precedentes no Rio Grande do Sul, atingindo 478 dos 497 municípios do estado, afetando 2.398.255 pessoas e resultando em 183 mortes e 27 desaparecidos. As tempestades fizeram com que os rios afluentes do lago Guaíba (rios Taquari, Caí, Pardo, Jacuí, Sinos e Gravataí) transbordassem, ocasionando enchentes na Região Metropolitana da capital Porto Alegre e municípios próximos.\n(Jose A. Marengo et. al. Relatório Técnico: Estado do clima, extremos de clima e desastres no Brasil em 2024. INCT/MC2. Adaptado)\n\nQual fator foi considerado importante para explicar a variabilidade nas chuvas observadas e a frente fria que trouxe chuvas, permanecendo estacionária no Sul do Brasil devido a um bloqueio atmosférico?",
+      "imagem": null,
+      "alternativas": {
+        "A": "Massa Tropical Continental (mTc), um sistema de ar quente e seco que se origina na Depressão do Chaco e atua no Centro-Oeste e interior do Sudeste, provocando elevação de temperatura e baixa umidade.",
+        "B": "Massa Polar Atlântica (mPa), uma massa de ar fria que se origina no Oceano Atlântico Sul e entra no território brasileiro pelo sul do país, provocando chuvas frontais principalmente nas regiões Sul, Sudeste e Litoral do Nordeste.",
+        "C": "La Niña-NOAA (LA-NOAA), um fenômeno climático caracterizado pelo resfriamento anormal das águas superficiais do Oceano Pacífico Equatorial, com tendência a maior regularidade de chuvas na região Centro-Oeste.",
+        "D": "El Niño-Oscilação Sul (ENSO), um fenômeno climático de escala global que aquece as águas do Pacífico Equatorial, associado ao aumento das temperaturas acima da média e aos elevados volumes de precipitação em determinadas regiões do país.",
+        "E": "Massa Equatorial Continental (mEc), que se origina na Amazônia e gera os chamados “Rios Voadores”, sendo responsável pelas altas temperaturas e chuvas abundantes (convectivas) no Brasil, sobretudo durante o verão."
+      },
+      "correta": "D",
+      "justificativa": "O El Niño (aquecimento do Pacífico Equatorial) de 2023–2024 favorece chuvas intensas no Sul do Brasil e foi apontado como fator importante das enchentes de 2024 no RS, junto ao bloqueio atmosférico.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 46"
+    },
+    {
+      "id": "q47",
+      "numero": 47,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — população",
+      "textoId": null,
+      "enunciado": "O município de São Paulo possui uma área territorial de 1.522,683 km² e, de acordo com o Censo Demográfico de 2022, uma população de 11.451.999 habitantes. Dividindo o número total de habitantes de São Paulo pela área de seu território, em quilômetros quadrados (km²), encontramos a sua densidade demográfica (7.528,26 hab./km²), também denominada população\n(IBGE. Cidades e Estados – São Paulo)",
+      "imagem": null,
+      "alternativas": {
+        "A": "residente.",
+        "B": "vegetativa.",
+        "C": "relativa.",
+        "D": "absoluta.",
+        "E": "natural."
+      },
+      "correta": "C",
+      "justificativa": "Densidade demográfica = população relativa (habitantes por km²). População absoluta é o total de habitantes.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 47"
+    },
+    {
+      "id": "q48",
+      "numero": 48,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — política nacional (2026)",
+      "textoId": null,
+      "enunciado": "Os TRE (Tribunal Regional Eleitoral) de dois estados brasileiros foram mobilizados para realizar eleições suplementares para governador, porque ocorreram vacância dos cargos. Em um deles, o titular foi afastado por abuso de poder econômico e no outro, o governador eleito renunciou às vésperas do julgamento do TSE (Tribunal Superior Eleitoral) que resultou na sua condenação por abuso de poder econômico e político.\n\nOs fatos ocorreram, respectivamente, nos seguintes estados:",
+      "imagem": null,
+      "alternativas": {
+        "A": "Roraima e Rio de Janeiro.",
+        "B": "Pernambuco e Pará.",
+        "C": "Amapá e Rio Grande do Norte.",
+        "D": "Acre e Ceará.",
+        "E": "Sergipe e Tocantins."
+      },
+      "correta": "A",
+      "justificativa": "Roraima: em abril de 2026 o TSE cassou o governador (Edilson Damião) por abuso de poder econômico e houve eleição suplementar em 21/06/2026. Rio de Janeiro: o governador renunciou às vésperas do julgamento no TSE que o condenou por abuso de poder político e econômico, o que também levou a eleição suplementar.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 48"
+    },
+    {
+      "id": "q49",
+      "numero": 49,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — internacional (2026)",
+      "textoId": null,
+      "enunciado": "As autoridades do ________ continuam a apuração do segundo turno da eleição presidencial, que foi realizado no domingo (7). O país enfrenta uma profunda divisão social, que é refletida em uma disputa acirrada pelo poder. A contagem continua de forma lenta. Até o momento, 99,688% das urnas foram apuradas. Keiko Fujimori, de direita, aparece com 50,111%, enquanto Roberto Sánchez, de esquerda, tem 49,889%. A diferença entre os dois candidatos é de 40.700 votos.\n(CNN Brasil. Acesso em 21.06.2026. Adaptado)\n\nAssinale a alternativa que completa corretamente a lacuna.",
+      "imagem": null,
+      "alternativas": {
+        "A": "Chile",
+        "B": "Panamá",
+        "C": "Peru",
+        "D": "Equador",
+        "E": "Suriname"
+      },
+      "correta": "C",
+      "justificativa": "Keiko Fujimori é política peruana (filha do ex-presidente Alberto Fujimori); o 2º turno da eleição presidencial do Peru foi em 7 de junho de 2026.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 49"
+    },
+    {
+      "id": "q50",
+      "numero": 50,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — ciência (2026)",
+      "textoId": null,
+      "enunciado": "Desenvolvida por pesquisadores da Universidade Federal do Rio de Janeiro (UFRJ), a polilaminina passou a ser apontada como uma possível revolução científica brasileira.\n(Veja Saúde. Acesso em 21.06.2026. Adaptado)\n\nEm estudos iniciais, a molécula se mostrou capaz de tratar a paraplegia e a tetraplegia, causadas por lesões",
+      "imagem": null,
+      "alternativas": {
+        "A": "cerebrais.",
+        "B": "medulares.",
+        "C": "musculares.",
+        "D": "hormonais.",
+        "E": "coronárias."
+      },
+      "correta": "B",
+      "justificativa": "A polilaminina, da UFRJ, é estudada para regenerar conexões nervosas em lesões da medula espinhal, que causam paraplegia e tetraplegia.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 50"
+    },
+    {
+      "id": "q51",
+      "numero": 51,
+      "disciplina": "informatica",
+      "assunto": "Windows 10 — área de transferência",
+      "textoId": null,
+      "enunciado": "Um usuário do MS-Windows 10, em sua configuração padrão, possui uma pasta com 5 pequenos arquivos txt, nomeadamente, a.txt, b.txt, c.txt, d.txt e e.txt. Mas deseja copiar cada um deles em sua respectiva pasta, as pastas A, B, C, D e E, ficando cada pasta com apenas seu respectivo arquivo.\n\nPara copiar os arquivos de forma eficiente, o usuário pode ________ o Histórico da Área de Transferência, selecionar ________ para que todos estejam no Histórico, acessar a primeira pasta de destino, acionar o atalho por teclado ________ e escolher o arquivo a ser colado. Em seguida, passar para a próxima pasta de destino e repetir o procedimento de acionar o atalho por teclado e selecionar o arquivo a ser colado e, assim sucessivamente, até colar cada arquivo em sua pasta correspondente.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do enunciado.",
+      "imagem": null,
+      "alternativas": {
+        "A": "ativar … cada arquivo na origem individualmente e acionar o atalho Ctrl + C entre cada arquivo selecionado … Ctrl + V",
+        "B": "desativar … todos os arquivos na origem ao mesmo tempo e acionar o atalho Ctrl + C … Windows + V",
+        "C": "desativar … todos os arquivos na origem ao mesmo tempo e acionar o atalho Ctrl + X … Windows + V",
+        "D": "ativar … todos os arquivos na origem ao mesmo tempo e acionar o atalho Ctrl + C … Ctrl + V",
+        "E": "ativar … cada arquivo na origem individualmente e acionar o atalho Ctrl + C entre cada arquivo selecionado … Windows + V"
+      },
+      "correta": "E",
+      "justificativa": "O Histórico da Área de Transferência (desativado por padrão) precisa ser ativado; cada arquivo deve ser copiado separadamente (Ctrl+C) para gerar um item no histórico; Windows+V abre o histórico para escolher o que colar. Ctrl+V só cola o último item.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 51"
+    },
+    {
+      "id": "q52",
+      "numero": 52,
+      "disciplina": "informatica",
+      "assunto": "Word 2016 — tabelas",
+      "textoId": null,
+      "enunciado": "Um usuário, por meio do MS-Word 2016, em sua configuração padrão, criou um novo documento vazio e inseriu uma tabela 2x2 vazia. Com o cursor na primeira célula, digitou A, depois pressionou Tab, digitou B, pressionou Tab, digitou C, pressionou Tab, digitou D, pressionou Tab, digitou E, pressionou Tab, digitou F, pressionou Enter, digitou G, pressionou Enter e, por fim, digitou H.\n\nApós todas as ações descritas no enunciado, a tabela possui quantas células?",
+      "imagem": null,
+      "alternativas": {
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "7",
+        "E": "8"
+      },
+      "correta": "A",
+      "justificativa": "A, B, C, D ocupam as 4 células. Tab na última célula cria uma nova linha (2 células): E e F. Enter dentro de célula só cria novo parágrafo na mesma célula (G e H ficam na célula de F). Total: 6 células.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 52"
+    },
+    {
+      "id": "q53",
+      "numero": 53,
+      "disciplina": "informatica",
+      "assunto": "Excel 2016 — funções",
+      "textoId": null,
+      "enunciado": "A planilha a seguir foi elaborada por meio do MS-Excel 2016, em sua configuração padrão:\n\nLinha 1: A1 = 20 | B1 = 40 | C1 = 20\nLinha 2: A2 = 10 | B2 = 10 | C2 = 30\nLinha 3: A3 = 30 | B3 = (vazia) | C3 = 10\nLinha 4: A4 = (vazia) | B4 = 30 | C4 = 40\nLinha 5: A5 = 40 | B5 = 20 | C5 = (vazia)\n\nAssinale a alternativa que apresenta o valor retornado pela fórmula =SE(MÉDIA(A1:C5)=20;MAIOR(A1:C5;10);MENOR(A1:C5;10)) após esta ser colocada na célula A6.",
+      "imagem": "/img/vunesp-2026/q53-planilha.png",
+      "imagemAlt": "Planilha com as colunas A, B e C e as linhas 1 a 6, com os valores transcritos no enunciado.",
+      "alternativas": {
+        "A": "40",
+        "B": "25",
+        "C": "30",
+        "D": "10",
+        "E": "20"
+      },
+      "correta": "A",
+      "justificativa": "MÉDIA ignora células vazias: 12 valores somam 300 → média 25 ≠ 20, então vale MENOR(A1:C5;10). Em ordem crescente: 10,10,10,20,20,20,30,30,30,40,40,40 → o 10º menor é 40.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 53"
+    },
+    {
+      "id": "q54",
+      "numero": 54,
+      "disciplina": "informatica",
+      "assunto": "PowerPoint 2016 — animações",
+      "textoId": null,
+      "enunciado": "Um soldado elaborou uma apresentação por meio do MS-PowerPoint 2016, em sua configuração padrão, e colocou uma animação para destacar, no momento da apresentação, o nome da cidade relacionada com as ocorrências atendidas, de modo que tal nome, após acionar a animação, aumentaria de tamanho na tela, destacando-o. Esse tipo de animação é do tipo ________ e aparece, no Painel de Animação, com a cor ________.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do enunciado.",
+      "imagem": null,
+      "alternativas": {
+        "A": "trajetória de movimento … azul",
+        "B": "entrada … azul",
+        "C": "saída … amarela",
+        "D": "ênfase … amarela",
+        "E": "saída … azul"
+      },
+      "correta": "D",
+      "justificativa": "Aumentar/diminuir é efeito de ênfase, representado em amarelo. Entrada = verde; saída = vermelho; trajetória de movimento = linha/ícone próprio.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 54"
+    },
+    {
+      "id": "q55",
+      "numero": 55,
+      "disciplina": "informatica",
+      "assunto": "Correio eletrônico — Gmail (Responder / Responder a todos / Cco)",
+      "textoId": null,
+      "enunciado": "Um soldado, por meio do Gmail, em sua configuração padrão, enviou a seguinte mensagem de e-mail:\n\nDe: SoldadoA\nPara: SoldadoB\nCc: TenenteA\nCco: CoronelA\nAssunto: coronelB\n\nTenenteA ao receber a mensagem de SoldadoA, clicou em Responder e enviou sua mensagem. SoldadoB ao receber a mensagem de SoldadoA, clicou em Responder a Todos e enviou sua mensagem. CoronelA ao receber a mensagem de SoldadoA, clicou em Responder a Todos e enviou sua mensagem. Por fim, todos que receberam a mensagem de SoldadoB, clicaram em Responder e enviaram suas mensagens.\n\nConsiderando que todos os e-mails foram enviados e recebidos com sucesso, assinale a alternativa com o total de e-mails recebidos, respectivamente, pelos usuários SoldadoA e SoldadoB.",
+      "imagem": null,
+      "alternativas": {
+        "A": "3 e 3.",
+        "B": "4 e 4.",
+        "C": "4 e 5.",
+        "D": "5 e 5.",
+        "E": "3 e 4."
+      },
+      "correta": "E",
+      "justificativa": "SoldadoA recebe: resposta do TenenteA, “responder a todos” do SoldadoB e “responder a todos” do CoronelA = 3. SoldadoB recebe: a mensagem original, o “responder a todos” do CoronelA (que vê Para e Cc) e as respostas de SoldadoA e TenenteA à mensagem dele = 4. O Cco (CoronelA) não aparece para os outros, então ninguém responde a ele.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 55"
+    },
+    {
+      "id": "q56",
+      "numero": 56,
+      "disciplina": "administracao-publica",
+      "assunto": "Constituição do Estado de SP — Segurança Pública",
+      "textoId": null,
+      "enunciado": "Como dever estatal, a segurança pública é exercida para a preservação da ordem pública e incolumidade das pessoas e do patrimônio, mantendo-a por meio de sua polícia, subordinada ao Governador, que, no Estado de São Paulo, é integrada pela",
+      "imagem": null,
+      "alternativas": {
+        "A": "Polícia Civil, Polícia Militar e Polícia Penal, apenas.",
+        "B": "Polícia Civil, Polícia Militar e Corpo de Bombeiros, apenas.",
+        "C": "Polícia Civil, Polícia Militar, Polícia Penal e Corpo de Bombeiros, apenas.",
+        "D": "Polícia Civil e Polícia Militar, apenas.",
+        "E": "Polícia Civil, Polícia Militar, Polícia Penal, Polícia Ferroviária e Corpo de Bombeiros."
+      },
+      "correta": "C",
+      "justificativa": "Constituição do Estado de SP, art. 139, § 2º (redação da EC estadual nº 51/2022): “A polícia do Estado será integrada pela Polícia Civil, Polícia Penal, Polícia Militar e Corpo de Bombeiros.” Pegadinha: B é a redação antiga, anterior à inclusão da Polícia Penal.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 56"
+    },
+    {
+      "id": "q57",
+      "numero": 57,
+      "disciplina": "administracao-publica",
+      "assunto": "CF/88 — Direitos políticos (militar elegível)",
+      "textoId": null,
+      "enunciado": "Leda é militar e pensa em se candidatar nas próximas eleições para o cargo de vereadora. Se Leda candidatar-se e tiver",
+      "imagem": null,
+      "alternativas": {
+        "A": "menos de 10 anos de serviço militar, deverá afastar-se temporariamente da atividade, podendo retornar à carreira militar se não for eleita, por não ter perdido o vínculo.",
+        "B": "mais de 10 anos de serviço militar, será agregada pela autoridade superior e, se eleita, passará automaticamente, no ato da diplomação, para a inatividade.",
+        "C": "menos de 10 anos de serviço militar, e, se for eleita, havendo compatibilidade de horários, poderá acumular ambos os cargos.",
+        "D": "mais de 10 anos de serviço militar, deverá ser afastada imediatamente da atividade, podendo escolher se permanecerá com o vínculo militar ativo ou inativo.",
+        "E": "menos de 10 anos de serviço militar, terá a candidatura cassada, pois esse é um dos casos expressamente proibidos pela Constituição Federal brasileira de 1988."
+      },
+      "correta": "B",
+      "justificativa": "CF/88, art. 14, § 8º: o militar alistável é elegível; I — com menos de 10 anos de serviço, deve afastar-se da atividade (afastamento definitivo, segundo o STF — A errada); II — com mais de 10 anos, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 57"
+    },
+    {
+      "id": "q58",
+      "numero": 58,
+      "disciplina": "administracao-publica",
+      "assunto": "CF/88 — Militares dos Estados (acumulação de cargos)",
+      "textoId": null,
+      "enunciado": "Pedro é um militar estadual e vem conjecturando sobre o exercício de outra atividade pública remunerada.\n\nFrente a essa suposição de Pedro, é correto afirmar que é",
+      "imagem": null,
+      "alternativas": {
+        "A": "permitida a acumulação com um cargo privativo de profissional da saúde para militares estaduais, independentemente de compatibilidade de horário, desde que haja prevalência da atividade militar.",
+        "B": "permitida a acumulação, remunerada ou não remunerada, para militares estaduais, desde que expressamente autorizados pela chefia imediata.",
+        "C": "vedada toda e qualquer acumulação remunerada de cargos públicos, mas não de empregos e funções, para militares estaduais.",
+        "D": "permitida a acumulação com um cargo de professor, para militares estaduais, desde que haja compatibilidade de horário e com prevalência da atividade militar.",
+        "E": "vedada toda e qualquer acumulação remunerada de cargos públicos para militares estaduais."
+      },
+      "correta": "D",
+      "justificativa": "CF/88, art. 42, § 3º (EC 101/2019): aplica-se aos militares dos Estados o art. 37, XVI (acumulação de cargo de professor, técnico/científico ou da saúde, com compatibilidade de horários), com prevalência da atividade militar. A dispensa a compatibilidade de horário — errada.",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 58"
+    },
+    {
+      "id": "q59",
+      "numero": 59,
+      "disciplina": "administracao-publica",
+      "assunto": "Constituição do Estado de SP — Poder Executivo",
+      "textoId": null,
+      "enunciado": "Em caso de impedimento do Governador e do Vice-Governador do Estado de São Paulo ou vacância dos respectivos cargos, serão chamados para o cargo de Chefe do Poder Executivo estadual, de forma sucessiva, o",
+      "imagem": null,
+      "alternativas": {
+        "A": "Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça, além da realização de eleições no caso de vacância dos cargos de Governador e Vice-Governador.",
+        "B": "Presidente do Tribunal de Justiça e o Presidente da Assembleia Legislativa, além da realização de eleições nos casos de impedimento ou vacância do Governador e do Vice-Governador.",
+        "C": "Presidente do Tribunal de Justiça e o Presidente da Assembleia Legislativa, além da realização de eleições no caso de vacância dos cargos de Governador e Vice-Governador.",
+        "D": "Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça, além da realização de eleições nos casos de impedimento ou vacância do Governador e do Vice-Governador.",
+        "E": "Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça, além da realização de eleições no caso de impedimento do Governador e do Vice-Governador."
+      },
+      "correta": "A",
+      "justificativa": "Constituição do Estado de SP, art. 40: são chamados, sucessivamente, o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça. Art. 41: só a vacância dos dois cargos gera nova eleição (impedimento é temporário).",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 59"
+    },
+    {
+      "id": "q60",
+      "numero": 60,
+      "disciplina": "administracao-publica",
+      "assunto": "Decreto estadual 68.155/23 — recursos",
+      "textoId": null,
+      "enunciado": "Um cidadão teve negado o acesso à informação por um órgão da Administração Pública do Estado de São Paulo. Mostrando-se em desacordo com a decisão exarada e com base no Decreto nº 68.155/2023, o interessado recorreu, no prazo de dez dias,",
+      "imagem": null,
+      "alternativas": {
+        "A": "ao Tribunal de Justiça do Estado (TJ).",
+        "B": "à Procuradoria Geral do Estado (PGE).",
+        "C": "à Controladoria Geral do Estado (CGE).",
+        "D": "ao Ministério Público do Estado (MPE).",
+        "E": "ao Tribunal de Contas do Estado (TCE)."
+      },
+      "correta": "C",
+      "justificativa": "Decreto 68.155/2023, art. 20: “Negado o acesso à informação pelos órgãos ou entidades da Administração Pública estadual, o interessado poderá recorrer, no prazo de 10 (dez) dias, à Controladoria Geral do Estado, que deverá se manifestar no prazo de 5 (cinco) dias.”",
+      "origem": "prova",
+      "fonte": "VUNESP 2026 — Aluno-Soldado PM-SP — questão 60"
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "id": "vunesp-2025",
+  "titulo": "Simulado 2 — Prova VUNESP 2025 (Soldado PM-SP)",
+  "descricao": "Prova real aplicada em 30/11/2025 (Edital DP-2/321/25) com gabarito definitivo oficial. As 2 questões anuladas (53 e 57) e as 3 de Atualidades (fatos de 2025) foram trocadas por 5 questões inéditas no estilo VUNESP, com fatos de 2026.",
+  "duracaoMinutos": 300,
+  "notaMinima": 30,
+  "fontes": [
+    {
+      "descricao": "Caderno de questões — PMES2502/001 Soldado PM de 2ª Classe, versão 1 (30/11/2025)",
+      "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/142349/vunesp-2025-pm-sp-soldado-pm-de-2-classe-prova.pdf"
+    },
+    {
+      "descricao": "Gabarito definitivo — Comunicado DP 023/321/25 (DOE 19/12/2025), Prova Tipo 1",
+      "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/12/DOECO-023.321.25-GABARITO-DEFINITIVO-ED.2.25.PDF.pdf"
+    }
+  ],
+  "textos": [
+    {
+      "id": "t1",
+      "titulo": "Tira — Mafalda",
+      "conteudo": "Quadro 1 — Amiga: “Mafalda, hoje seu pai passou de carro **na frente da** padaria e uma senhora disse...”\nQuadro 2 — Amiga: “Veja só, esse pé-rapado agora tem carro!” — Mafalda: “Será que você ouviu direito?”\nQuadro 3 — Amiga: “Eu não estava lá. Foi minha mãe que ouviu e me contou.” — Mafalda: “E será que a tal senhora estava falando do meu pai? Decerto estavam passando outros caras de carro, não é?”\nQuadro 4 — Amiga: “Claro, pode ser...”\nQuadro 5 — Amiga: “É, mas minha mãe conhece seu pai, não é?”",
+      "fonte": "Quino. 10 anos com Mafalda. São Paulo: Martins Fontes, 2018. Adaptado",
+      "imagem": "/img/vunesp-2025/tira-mafalda.png",
+      "imagemAlt": "Tira da Mafalda em cinco quadros conversando com uma amiga, com as falas transcritas abaixo."
+    },
+    {
+      "id": "t2",
+      "titulo": "Poema",
+      "conteudo": "Há estes dias em que pressentimos na casa\na ruína da casa\ne no corpo\na morte do corpo\ne no amor\no fim do amor\nestes dias\nem que tomar o ônibus é no entanto perdê-lo\ne chegar a tempo é já chegar demasiado tarde\nnão são coisas que se expliquem\napenas são dias em que de repente sabemos\no que sempre soubemos e todos sabem\nque a madeira é apenas o que vem logo antes\nda cinza\ne por mais vidas que tenha\ncada gato\né o cadáver de um gato",
+      "fonte": "Ana Martins Marques. O livro das semelhanças. São Paulo: Companhia das Letras, 2015"
+    },
+    {
+      "id": "t3",
+      "titulo": "Texto de Ladislau Dowbor",
+      "conteudo": "Nos últimos tempos, rompeu-se o **elo** colaborativo entre gerações. Nas famílias tradicionais, por milhares de anos, ter filhos significava que, quando os pais **envelhecessem** e não pudessem mais trabalhar, os filhos adultos cuidariam deles. Assim, garantia-se um equilíbrio entre a idade adulta produtiva e os dependentes (crianças e idosos) em uma cadeia de solidariedade intergeracional. Mas o que acontece quando a maioria dos adultos não tem filhos, como vem acontecendo?\n\nNos países nórdicos, políticas públicas garantem **lares** dignos para idosos e saúde gratuita para a população envelhecida. O que antes era responsabilidade das famílias, agora é assegurado em escala coletiva. Nos apartamentos **exíguos** da família nuclear, não há espaço para os avós, mas ao menos há apoio público. Já em países como EUA, e sobretudo no Brasil, os idosos enfrentam apoio familiar **declinante** e políticas sociais precárias. Os asilos privados? Caríssimos e mal administrados – quando não criminosamente **negligenciados**. Sistemas que só visam lucro máximo não são opção de gestão adequada – pra dizer o mínimo. E a ansiedade acerca de nosso **futuro** quando idosos já é sentida quando estamos na meia idade.",
+      "fonte": "Ladislau Dowbor. Disponível em: https://outraspalavras.net/crise-civilizatoria/dowbor-pra-nos-tirar-da-solidao/. Acesso em 28/09/2025. Adaptado. (Os destaques em negrito são os da prova.)"
+    },
+    {
+      "id": "t4",
+      "titulo": "Assassinato digital",
+      "conteudo": "Ao contrário de tempos passados, quando sumir com alguém exigia certo grau de dificuldade e até risco criminal, hoje tornou-se facílimo dar fim a uma pessoa. Bastam um dedo e algumas teclas. É possível mudar completamente o círculo de amizades, sumir da turma, buscar novos ares, sem grandes enfrentamentos. Um amigo estava falando de sua ex: “Bloqueei”. Explicou que bloqueou em tudo: no WhatsApp, no Instagram, no Face. Em qualquer outra rede social, uma pessoa existe ou não existe. Se é bloqueada em todos os canais em que pode se comunicar com a outra, tecnicamente não existe mais. Simplesmente deixa de estar presente. Mesmo porque, na atualidade, a presença é mais digital que física em um número imenso de casos.\n\nHouve um tempo **em que** eu me admirava ao dar uma “limpa” no celular. Por que tanta gente, **com quem** nunca converso, tantos endereços **que** já não fazem parte do meu dia a dia? Para meu susto, recebi reclamações: “Por que você me deletou?”, “Me bloqueou?”. Na prática, respondia: “Porque a gente não se falava mais”. Descobri que estar na minha rede mesmo sem papo era um modo de afirmar a existência da pessoa em minha vida. **Portanto**, era ofensivo ser excluído. Parecia sem sentido. Mas entendi. **Se** a pessoa for deletada ou, pior, bloqueada, simplesmente deixa de existir. A comparação é forte, mas inevitável: morre.\n\nEu ainda acredito nas relações de carne e osso, nos abraços, nos encontros longos e profundos. Mas descubro que os relacionamentos digitais tomaram um espaço impressionante. Deletar equivale a dizer adeus. E dizer adeus é sempre uma forma de luto.",
+      "fonte": "Walcyr Carrasco. Disponível em: https://veja.abril.com.br/coluna/walcyr-carrasco/assassinato-digital/. Acesso em 28/09/2025. Adaptado"
+    },
+    {
+      "id": "t5",
+      "titulo": "Tira — balanço",
+      "conteudo": "Quadro 1 — Uma menina de óculos grita: “**Ajeitem** a coluna! Olhem pra frente! Pés alinhados! Menos impulso!”\nQuadro 2 — Duas crianças se balançam tranquilamente; a menina de óculos, de pé, com os braços para cima, diz: “Vocês não sabem se divertir!”",
+      "fonte": "Eduardo Arruda. Disponível em: https://x.com/ed_arruda/status/1894695844282093685/photo/1. Acesso em 01/10/2025",
+      "imagem": "/img/vunesp-2025/tira-balanco.png",
+      "imagemAlt": "Tira em dois quadros: uma menina de óculos dá ordens rígidas a crianças que brincam no balanço."
+    },
+    {
+      "id": "t6",
+      "titulo": "Quando apostar vira um problema",
+      "conteudo": "Em 2023, cerca de 28 milhões de brasileiros de 14 anos ou mais (ou 17,6% da população nesta faixa de idade) diziam ter apostado no ano anterior, segundo estudo publicado pela Universidade Federal de São Paulo (Unifesp), em parceria com o Ministério da Justiça e Segurança Pública, em abril deste ano.\n\nEntre os apostadores, 10,9 milhões apresentavam características de jogo de risco ou problemático — número equivalente a 38,6% do total de apostadores e 7,3% da população em geral. Dentro desse grupo dos apostadores problemáticos, 1,4 milhão de brasileiros apresentava um padrão de apostas compatível com o diagnóstico de transtorno do jogo, enfermidade caracterizada pelo desejo incontrolável de apostar mesmo diante de prejuízos — contingente equivalente a 5% dos jogadores e 0,8% da população total acima de 14 anos.\n\n“Há mais de 30 anos, a ciência entendeu que o cérebro não fica só dependente de substâncias químicas, mas também de comportamentos muito ativadores das áreas que processam prazer no cérebro”, diz Rodrigo Machado, psiquiatra do Programa de Transtornos do Impulso do Instituto de Psiquiatria (IPq) do Hospital das Clínicas da Universidade de São Paulo (FMUSP).\n\nMas houve uma mudança no perfil dos jogos de azar que levou à explosão dos casos de dependência no Brasil, **especialmente** desde 2018. “Com a tecnologia e a extrema difusão dos cassinos online, passamos a ter cassinos no bolso 24 horas. Qualquer pessoa consegue acessar as plataformas de apostas, bets esportivas etc., quando antes você precisava se deslocar fisicamente até um determinado lugar”, afirma o especialista em jogo compulsivo.\n\nOutra mudança, diz ele, foi na própria dinâmica do jogo de azar através das plataformas digitais. Por exemplo, apostas em jogos de futebol sempre existiram, mas antes só se apostava no resultado final. Já nas plataformas de apostas, é possível fazer as chamadas “apostas in-play”, **enquanto** o jogo está acontecendo. “Quando você promove um ciclo ultrarrápido de apostas, você encurta a distância entre o ato de apostar e o resultado final, fazendo com que as pessoas entrem num loop de compulsividade e, consequentemente, de hiperestimulação dos centros que processam o prazer no cérebro”, afirma Machado.",
+      "fonte": "Thais Carrança. Disponível em: https://www.bbc.com/portuguese/articles/ckgzk0g8317o. Acesso em: 01/10/2025. Adaptado"
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "numero": 1,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de tira / informação implícita",
+      "textoId": "t1",
+      "enunciado": "Assinale a alternativa com a informação implícita que provoca o efeito de humor da tira.",
+      "imagem": null,
+      "alternativas": {
+        "A": "O pai de Mafalda passou de carro na frente da padaria e foi visto por uma mulher que o desprezou.",
+        "B": "Mafalda não sabia que seu pai havia comprado um carro novo, por isso questiona a informação da amiga.",
+        "C": "A expressão “pé-rapado” pode ser usada para descrever muitas pessoas, mas não o pai de Mafalda.",
+        "D": "A senhora que chamou o pai de Mafalda de “pé-rapado” não tem como conhecer a real situação financeira dele.",
+        "E": "A amiga considera que “pé-rapado” seja uma expressão adequada para se referir ao pai de Mafalda."
+      },
+      "correta": "E",
+      "justificativa": "No último quadro, a amiga insiste que a mãe conhece o pai de Mafalda — ou seja, deixa implícito que concorda que ele é o “pé-rapado”. Essa “indireta” involuntária gera o humor.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 1"
+    },
+    {
+      "id": "q02",
+      "numero": 2,
+      "disciplina": "portugues",
+      "assunto": "Locução prepositiva / crase",
+      "textoId": "t1",
+      "enunciado": "Em – ...hoje seu pai passou de carro **na frente da** padaria... –, a expressão destacada pode ser substituída, em conformidade com a norma-padrão, por:",
+      "imagem": null,
+      "alternativas": {
+        "A": "diante à",
+        "B": "defronte na",
+        "C": "a frente da",
+        "D": "diante da",
+        "E": "adiante à"
+      },
+      "correta": "D",
+      "justificativa": "A locução padrão é “diante de” (+ a padaria = “diante da padaria”). “Diante à”, “defronte na” e “adiante à” não seguem a regência padrão; “a frente da” exigiria crase (“à frente da”).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 2"
+    },
+    {
+      "id": "q03",
+      "numero": 3,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto literário (poema)",
+      "textoId": "t2",
+      "enunciado": "A partir da leitura do poema, é correto afirmar que o eu lírico expressa",
+      "imagem": null,
+      "alternativas": {
+        "A": "desencantamento pelas circunstâncias presentes e tentativa de recuperar o passado.",
+        "B": "consciência sobre a impermanência de todos os seres, sejam eles animados ou inanimados.",
+        "C": "preocupação pelo descaso com que os humanos tratam suas vidas e as dos demais seres.",
+        "D": "dificuldade em aceitar os obstáculos encontrados no cotidiano, como a perda de um ônibus.",
+        "E": "nostalgia de coisas que marcaram sua vida, como as casas e os amores do passado."
+      },
+      "correta": "B",
+      "justificativa": "A casa traz em si a ruína, o corpo a morte, a madeira a cinza, o gato o cadáver: tudo — vivo (gato, corpo) ou não (casa, madeira) — é passageiro.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 3"
+    },
+    {
+      "id": "q04",
+      "numero": 4,
+      "disciplina": "portugues",
+      "assunto": "Pontuação — vírgula",
+      "textoId": "t2",
+      "enunciado": "Assinale a alternativa em que o acréscimo de vírgula(s) está em conformidade com a norma-padrão de emprego desse sinal de pontuação.",
+      "imagem": null,
+      "alternativas": {
+        "A": "Há, estes dias em que pressentimos, na casa",
+        "B": "apenas são, dias em que, de repente sabemos",
+        "C": "em que tomar o ônibus é, no entanto, perdê-lo",
+        "D": "e chegar a tempo, é já chegar demasiado tarde",
+        "E": "que a madeira, é apenas o que vem logo antes"
+      },
+      "correta": "C",
+      "justificativa": "Conjunção deslocada (“no entanto”) intercalada na oração deve vir entre vírgulas. Nas demais, a vírgula separa verbo de seu complemento (A, B) ou sujeito do verbo (D, E) — proibido.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 4"
+    },
+    {
+      "id": "q05",
+      "numero": 5,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t3",
+      "enunciado": "Em relação à “cadeia de solidariedade intergeracional” (1º parágrafo), é correto afirmar, com base no texto, que esta",
+      "imagem": null,
+      "alternativas": {
+        "A": "tem se mostrado mais forte nos países nórdicos, em que a taxa de natalidade segue estável como no passado.",
+        "B": "fica afetada quando nascem menos crianças, fazendo com que os países devam criar estratégias de cuidado com os idosos.",
+        "C": "depende de decisões individuais e familiares, motivo pelo qual os países têm dificuldade em promovê-la.",
+        "D": "é particularmente preocupante em países como o Brasil e os Estados Unidos, lugares em que o número de idosos é baixo.",
+        "E": "está baseada, tradicionalmente, na criação de filhos autônomos que possam trabalhar para sustentar a si próprios."
+      },
+      "correta": "B",
+      "justificativa": "A cadeia dependia de os filhos cuidarem dos pais; sem filhos, “o que acontece?”. O texto mostra que, nos países nórdicos, o Estado assumiu esse cuidado — logo, menos nascimentos exigem estratégias públicas.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 5"
+    },
+    {
+      "id": "q06",
+      "numero": 6,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t3",
+      "enunciado": "Quanto à comparação feita no texto entre o Brasil e outros países, é correto afirmar:",
+      "imagem": null,
+      "alternativas": {
+        "A": "Os países nórdicos e o Brasil negligenciam tanto o papel do Estado quanto o da família no cuidado com os mais velhos.",
+        "B": "Nos países nórdicos, a responsabilidade com os idosos permanece majoritariamente com as famílias, enquanto no Brasil o Estado complementa a assistência.",
+        "C": "Os asilos privados tanto no Brasil quanto nos EUA são em geral bem administrados, mas inacessíveis para a maioria da população.",
+        "D": "A atuação das políticas públicas nos países nórdicos assegura dignidade aos idosos, enquanto no Brasil os asilos são opções insatisfatórias.",
+        "E": "Os modelos de gestão baseados no lucro máximo vigoram nos países nórdicos, mas não no Brasil, e são uma solução adequada para o cuidado dos idosos."
+      },
+      "correta": "D",
+      "justificativa": "“Nos países nórdicos, políticas públicas garantem lares dignos para idosos”; no Brasil, os asilos privados são “caríssimos e mal administrados”. B inverte os papéis; C contradiz o “mal administrados”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 6"
+    },
+    {
+      "id": "q07",
+      "numero": 7,
+      "disciplina": "portugues",
+      "assunto": "Sinônimos",
+      "textoId": "t3",
+      "enunciado": "Considere os trechos:\n• Nos apartamentos **exíguos** da família nuclear, não há espaço para os avós... (2º parágrafo)\n• ... sobretudo no Brasil, os idosos enfrentam apoio familiar **declinante**... (2º parágrafo)\n\nNo contexto em que foram empregadas, as palavras destacadas têm como sinônimos, respectivamente,",
+      "imagem": null,
+      "alternativas": {
+        "A": "íntimos e descendente.",
+        "B": "extensos e grave.",
+        "C": "apertados e excludente.",
+        "D": "reduzidos e crescente.",
+        "E": "pequenos e decadente."
+      },
+      "correta": "E",
+      "justificativa": "“Exíguo” = pequeno, escasso; “declinante” = que declina, que está em queda = decadente. Em D, “reduzidos” serviria, mas “crescente” é o oposto de “declinante”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 7"
+    },
+    {
+      "id": "q08",
+      "numero": 8,
+      "disciplina": "portugues",
+      "assunto": "Sentido próprio e figurado",
+      "textoId": "t3",
+      "enunciado": "Foi empregada em sentido figurado a palavra destacada em:",
+      "imagem": null,
+      "alternativas": {
+        "A": "Nos países nórdicos, políticas públicas garantem **lares** dignos para idosos... (2º parágrafo)",
+        "B": "... quando os pais **envelhecessem** e não pudessem mais trabalhar... (1º parágrafo)",
+        "C": "Caríssimos e mal administrados – quando não criminosamente **negligenciados**. (2º parágrafo)",
+        "D": "Nos últimos tempos, rompeu-se o **elo** colaborativo entre gerações. (1º parágrafo)",
+        "E": "E a ansiedade acerca de nosso **futuro** quando idosos já é sentida... (2º parágrafo)"
+      },
+      "correta": "D",
+      "justificativa": "“Elo” é, literalmente, o anel de uma corrente; aqui designa o vínculo entre gerações — sentido figurado. As demais palavras estão no sentido literal.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 8"
+    },
+    {
+      "id": "q09",
+      "numero": 9,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t4",
+      "enunciado": "A respeito das transformações nas formas de relacionamento interpessoal com as tecnologias digitais, o autor do texto",
+      "imagem": null,
+      "alternativas": {
+        "A": "reconhece o impacto das redes sociais, mas valoriza, acima delas, as relações presenciais e concretas.",
+        "B": "afirma que, no passado, as relações humanas eram menos sólidas, pois não havia redes sociais para mantê-las.",
+        "C": "considera que o bloqueio em redes sociais não gera maiores consequências para a percepção da existência do outro.",
+        "D": "entende que excluir alguém das redes sociais, nos dias de hoje, é um crime mais grave do que matar uma pessoa.",
+        "E": "defende que as relações digitais substituíram de forma saudável e definitiva os vínculos presenciais."
+      },
+      "correta": "A",
+      "justificativa": "“Eu ainda acredito nas relações de carne e osso [...]. Mas descubro que os relacionamentos digitais tomaram um espaço impressionante.” Ele reconhece o peso do digital, mas valoriza o presencial.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 9"
+    },
+    {
+      "id": "q10",
+      "numero": 10,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t4",
+      "enunciado": "É correto afirmar que no trecho “Deletar equivale a dizer adeus. E dizer adeus é sempre uma forma de luto” (3º parágrafo), o autor procura",
+      "imagem": null,
+      "alternativas": {
+        "A": "sugerir que o luto digital é uma experiência que afeta principalmente os mais jovens, que desconhecem lutos reais.",
+        "B": "criticar aqueles indivíduos que não reconhecem o peso emocional dos vínculos virtuais nos dias de hoje.",
+        "C": "enfatizar que a exclusão digital tem valor simbólico equivalente ao rompimento definitivo de laços afetivos.",
+        "D": "suavizar o impacto das relações digitais, apresentando-as como menos intensas do que as presenciais.",
+        "E": "ilustrar que as despedidas virtuais são passageiras, visto que as pessoas não estão verdadeiramente mortas."
+      },
+      "correta": "C",
+      "justificativa": "Ao comparar “deletar” a “dizer adeus” e a “luto”, o autor reforça que excluir alguém digitalmente tem o peso simbólico de um rompimento definitivo.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 10"
+    },
+    {
+      "id": "q11",
+      "numero": 11,
+      "disciplina": "portugues",
+      "assunto": "Conjunções — relações de sentido",
+      "textoId": "t4",
+      "enunciado": "Considere os trechos do 2º parágrafo:\n• ... estar na minha rede mesmo sem papo era um modo de afirmar a existência da pessoa em minha vida. **Portanto**, era ofensivo ser excluído.\n• **Se** a pessoa for deletada ou, pior, bloqueada, simplesmente deixa de existir.\n\nÉ correto afirmar que os termos destacados estabelecem, respectivamente, relações de sentido de",
+      "imagem": null,
+      "alternativas": {
+        "A": "conclusão e concessão.",
+        "B": "conclusão e condição.",
+        "C": "concessão e condição.",
+        "D": "condição e conclusão.",
+        "E": "condição e concessão."
+      },
+      "correta": "B",
+      "justificativa": "“Portanto” é conjunção conclusiva; “se” (seguido de futuro do subjuntivo “for”) introduz condição.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 11"
+    },
+    {
+      "id": "q12",
+      "numero": 12,
+      "disciplina": "portugues",
+      "assunto": "Pronomes relativos",
+      "textoId": "t4",
+      "enunciado": "Considere o trecho:\n• Houve um tempo **em que** eu me admirava ao dar uma “limpa” no celular. Por que tanta gente, **com quem** nunca converso, tantos endereços **que** já não fazem parte do meu dia a dia?\n\nAs expressões destacadas podem ser substituídas, respectivamente e em conformidade com a norma-padrão de emprego dos pronomes, por:",
+      "imagem": null,
+      "alternativas": {
+        "A": "no qual … que … onde",
+        "B": "de que … com as quais … nos quais",
+        "C": "onde … que … os quais",
+        "D": "onde … de quem … nos quais",
+        "E": "no qual … com a qual … os quais"
+      },
+      "correta": "E",
+      "justificativa": "“Um tempo em que” = “no qual” (masc. sing.); “tanta gente com quem” = “com a qual” (gente: fem. sing.; conversar com); “endereços que” (sujeito) = “os quais”. “Onde” só se usa para lugar físico.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 12"
+    },
+    {
+      "id": "q13",
+      "numero": 13,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de tira / humor",
+      "textoId": "t5",
+      "enunciado": "A partir da leitura da tira, é correto afirmar que seu efeito de humor deriva do fato de que a menina que fala",
+      "imagem": null,
+      "alternativas": {
+        "A": "encara com extremo rigor uma circunstância da qual se espera divertimento.",
+        "B": "dissimula sua aversão ao balanço com uma postura severa frente à brincadeira.",
+        "C": "profere insultos às demais crianças, incitando-as a pararem de se balançar.",
+        "D": "irrita-se com a aversão das crianças a regras morais de comportamento.",
+        "E": "emprega a austeridade necessária para as crianças aprenderem a se balançar."
+      },
+      "correta": "A",
+      "justificativa": "Ela dá ordens rígidas (“Ajeitem a coluna! Pés alinhados!”) numa brincadeira e ainda diz que os outros “não sabem se divertir” — o rigor exagerado contrasta com a diversão esperada.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 13"
+    },
+    {
+      "id": "q14",
+      "numero": 14,
+      "disciplina": "portugues",
+      "assunto": "Verbo — modo imperativo",
+      "textoId": "t5",
+      "enunciado": "Em – **Ajeitem** a coluna – (1º quadro), a palavra destacada está conjugada no mesmo modo verbal que aquela destacada em:",
+      "imagem": null,
+      "alternativas": {
+        "A": "É preciso que as crianças **aprendam** a respeitar as diferenças desde muito cedo na vida.",
+        "B": "**Reconhecem-se** as brincadeiras que são importantes para o desenvolvimento da criança.",
+        "C": "Para que se **divertissem**, as crianças deveriam ter acesso a parques públicos na cidade.",
+        "D": "As crianças ainda estão aprendendo, então **sejam** pacientes com elas, por favor.",
+        "E": "Nunca se sabe se as crianças **conseguem** fazer amizades com outras da mesma idade."
+      },
+      "correta": "D",
+      "justificativa": "“Ajeitem” e “sejam” estão no imperativo (ordem/pedido). “Aprendam” e “divertissem” estão no subjuntivo; “reconhecem” e “conseguem”, no indicativo.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 14"
+    },
+    {
+      "id": "q15",
+      "numero": 15,
+      "disciplina": "portugues",
+      "assunto": "Concordância verbal e nominal",
+      "textoId": null,
+      "enunciado": "Assinale a alternativa redigida em conformidade com a norma-padrão de concordância.",
+      "imagem": null,
+      "alternativas": {
+        "A": "Durante a nossa infância era comum brincadeiras em que se respeitava as regras do jogo.",
+        "B": "Haviam muitas crianças que brincavam no parque junto à professora que a acompanhava.",
+        "C": "Foi preciso que as crianças permanecessem no parque depois daquele fatídico intervalo.",
+        "D": "Comprou-se para o pátio da escola alguns brinquedos novos que foi alvo de depredação.",
+        "E": "Para aprender a se balançar bem, é necessário muita prudência nas primeiras tentativas."
+      },
+      "correta": "C",
+      "justificativa": "Em C, “foi preciso” tem como sujeito a oração “que as crianças permanecessem” (singular) e o verbo concorda com “as crianças”. Erros: A — “eram comuns brincadeiras” e “se respeitavam as regras”; B — “haver” (existir) é impessoal: “Havia”, e “que as acompanhava”; D — “Compraram-se... brinquedos... que foram”; E — com determinante, “é necessária muita prudência”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 15"
+    },
+    {
+      "id": "q16",
+      "numero": 16,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t6",
+      "enunciado": "De acordo com as informações do texto, é correto afirmar que foi um fator determinante para o aumento dos casos de dependência de jogos de azar no Brasil, nos últimos anos,",
+      "imagem": null,
+      "alternativas": {
+        "A": "a chegada à juventude e à vida adulta de uma população que nasceu num contexto totalmente tecnológico e cresceu envolvida com jogos eletrônicos.",
+        "B": "a investigação do padrão comportamental dos jogadores, o que possibilitou a identificação do diagnóstico de transtorno do jogo em milhares de apostadores.",
+        "C": "a propagação de inúmeras plataformas digitais de apostas, em decorrência do avanço tecnológico, que proporciona facilidade de acesso a praticamente qualquer pessoa.",
+        "D": "a fiscalização dos jogos de azar pelo governo federal, que acabou por evidenciar os dados que, anteriormente, sequer eram coletados.",
+        "E": "o aumento do número de cassinos físicos em território nacional motivado pela adesão popular decorrente do aumento de plataformas digitais."
+      },
+      "correta": "C",
+      "justificativa": "“Com a tecnologia e a extrema difusão dos cassinos online, passamos a ter cassinos no bolso 24 horas. Qualquer pessoa consegue acessar as plataformas...”",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 16"
+    },
+    {
+      "id": "q17",
+      "numero": 17,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de texto",
+      "textoId": "t6",
+      "enunciado": "Assinale a alternativa que está de acordo com a opinião expressa no texto pelo psiquiatra Rodrigo Machado.",
+      "imagem": null,
+      "alternativas": {
+        "A": "A celeridade do ciclo das apostas é capaz de aplacar as chances de prejuízo financeiro aos apostadores.",
+        "B": "O ciclo acelerado de apostas costuma frustrar mais os apostadores, prejudicando sua permanência nas plataformas.",
+        "C": "As apostas esportivas, como as de jogos de futebol, tendem a ser menos perigosas do que outras modalidades.",
+        "D": "A velocidade do resultado das apostas é inversamente proporcional à estimulação de áreas cerebrais ligadas ao prazer.",
+        "E": "O tempo de intervalo entre a aposta e seu resultado influencia significativamente o nível de prazer e de compulsão."
+      },
+      "correta": "E",
+      "justificativa": "Machado diz que o “ciclo ultrarrápido” encurta a distância entre apostar e o resultado, levando a um “loop de compulsividade” e à “hiperestimulação” dos centros de prazer. D inverte: quanto mais rápido, MAIS estímulo (diretamente, não inversamente).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 17"
+    },
+    {
+      "id": "q18",
+      "numero": 18,
+      "disciplina": "portugues",
+      "assunto": "Interpretação de dados no texto (porcentagem)",
+      "textoId": "t6",
+      "enunciado": "De acordo com os dados apresentados no texto, é correto afirmar que",
+      "imagem": null,
+      "alternativas": {
+        "A": "o número de apostadores com transtorno do jogo representa 38,6% dos que apostaram.",
+        "B": "a maioria dos que apostaram em 2022 foi diagnosticada com algum tipo de dependência.",
+        "C": "os comportamentos de jogo de risco já atingem mais de 5% da população em geral.",
+        "D": "menos de 10% da população brasileira acima de 14 anos realizou algum tipo de aposta em 2022.",
+        "E": "entre os apostadores, menos de um terço apresentou comportamento de risco ou problemático."
+      },
+      "correta": "C",
+      "justificativa": "Jogo de risco ou problemático: 7,3% da população em geral (> 5%). A: 38,6% é o grupo de risco, e não o transtorno (5%); D: foram 17,6%; E: 38,6% é mais de um terço.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 18"
+    },
+    {
+      "id": "q19",
+      "numero": 19,
+      "disciplina": "portugues",
+      "assunto": "Advérbios e conjunções — sentido",
+      "textoId": "t6",
+      "enunciado": "Considere as frases:\n• Mas houve uma mudança no perfil dos jogos de azar que levou à explosão dos casos de dependência no Brasil, **especialmente** desde 2018. (4º parágrafo)\n• “Já nas plataformas de apostas, é possível fazer as chamadas apostas ‘in-play’, **enquanto** o jogo está acontecendo.” (5º parágrafo)\n\nÉ correto afirmar, a respeito das palavras destacadas, que",
+      "imagem": null,
+      "alternativas": {
+        "A": "“especialmente” expressa circunstância de ordem, com sentido de “primeiramente”; e “enquanto” estabelece relação de conformidade, sendo equivalente a “na qualidade de”.",
+        "B": "“especialmente” expressa circunstância de modo, com sentido de “particularmente”; e “enquanto” estabelece relação temporal, sendo equivalente a “durante o tempo em que”.",
+        "C": "“especialmente” expressa circunstância de dúvida, com sentido de “possivelmente”; e “enquanto” estabelece relação proporcional, sendo equivalente a “à medida que”.",
+        "D": "“especialmente” expressa circunstância de tempo, com sentido de “outrora”; e “enquanto” estabelece relação proporcional, sendo equivalente a “ao passo que”.",
+        "E": "“especialmente” expressa circunstância de intensidade, com sentido de “muito”; e “enquanto” estabelece relação temporal, sendo equivalente a “quando”."
+      },
+      "correta": "B",
+      "justificativa": "“Especialmente” (= particularmente) é advérbio de modo; “enquanto o jogo está acontecendo” indica simultaneidade, tempo = “durante o tempo em que”.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 19"
+    },
+    {
+      "id": "q20",
+      "numero": 20,
+      "disciplina": "portugues",
+      "assunto": "Crase",
+      "textoId": null,
+      "enunciado": "Considere a frase:\n\nDevido ___ facilidade de acessar as plataformas online, vem crescendo o número de brasileiros expostos ___ atividades como as apostas, que são prejudiciais ___ saúde mental.\n\nAssinale a alternativa que preenche, respectivamente, as lacunas, de acordo com a norma-padrão de emprego do acento indicativo de crase.",
+      "imagem": null,
+      "alternativas": {
+        "A": "à … a … à",
+        "B": "à … à … a",
+        "C": "a … às … a",
+        "D": "à … à … à",
+        "E": "a … as … à"
+      },
+      "correta": "A",
+      "justificativa": "“Devido a” + “a facilidade” = à; “expostos a atividades” (palavra no plural sem artigo → só preposição “a”, sem crase); “prejudiciais a” + “a saúde” = à.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 20"
+    },
+    {
+      "id": "q21",
+      "numero": 21,
+      "disciplina": "matematica",
+      "assunto": "Números inteiros — operações",
+      "textoId": null,
+      "enunciado": "Ao iniciar mais um dia de trabalho, um pequeno comércio tinha R$ 1.280,00 de dinheiro em caixa na loja. Durante esse dia, aconteceram os seguintes eventos:\n• Pagamento de fornecedor: R$ 675,00\n• Recebimento ao realizar venda: R$ 42,00\n• Recebimento ao realizar venda: R$ 67,00\n• Recebimento ao realizar venda: R$ 148,00\n• Recebimento ao realizar venda: R$ 95,00\n• Pagamento de fornecedor: R$ 742,00\n• Recebimento ao realizar venda: R$ 127,00\n• Pagamento de fornecedor: R$ 159,00\n\nConsiderando que todos esses pagamentos e recebimentos foram feitos utilizando apenas o dinheiro do caixa, é correto afirmar que o saldo em caixa, após essas movimentações, foi de",
+      "imagem": null,
+      "alternativas": {
+        "A": "R$ 189,00.",
+        "B": "R$ 183,00.",
+        "C": "R$ 175,00.",
+        "D": "R$ 192,00.",
+        "E": "R$ 178,00."
+      },
+      "correta": "B",
+      "justificativa": "Recebimentos: 42 + 67 + 148 + 95 + 127 = 479. Pagamentos: 675 + 742 + 159 = 1.576. Saldo: 1.280 + 479 − 1.576 = R$ 183,00.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 21"
+    },
+    {
+      "id": "q22",
+      "numero": 22,
+      "disciplina": "matematica",
+      "assunto": "Frações — situação-problema",
+      "textoId": null,
+      "enunciado": "O resultado do censo populacional em um município mostrou que 17.076 habitantes são pessoas do sexo feminino, representando 3/5 da população total. O censo também indicou que 1/3 das pessoas do sexo feminino do município tem menos de 30 anos de idade e que 3/8 das pessoas do sexo masculino do município têm 30 anos de idade ou mais.\n\nA Secretaria de Saúde desse município encomendou 15 mil doses de uma vacina para ser aplicada na população com menos de 30 anos de idade; logo, se todas as pessoas nessa faixa etária receberem uma dose dessa vacina, o número de doses que sobrará da encomenda será",
+      "imagem": null,
+      "alternativas": {
+        "A": "4.822.",
+        "B": "2.268.",
+        "C": "2.794.",
+        "D": "2.193.",
+        "E": "5.039."
+      },
+      "correta": "D",
+      "justificativa": "Total: 17.076 ÷ 3/5 = 28.460; homens: 11.384. Mulheres < 30: 17.076 ÷ 3 = 5.692. Homens < 30: 5/8 de 11.384 = 7.115. Total < 30: 12.807. Sobram 15.000 − 12.807 = 2.193.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 22"
+    },
+    {
+      "id": "q23",
+      "numero": 23,
+      "disciplina": "matematica",
+      "assunto": "MMC",
+      "textoId": null,
+      "enunciado": "Três amigos trabalham em empresas diferentes, e cada um deles tem uma escala de trabalho diferente. Para um deles, a escala é 2 x 1, que significa 2 dias trabalhados consecutivamente seguidos de 1 dia de folga. Para os outros dois amigos, a escala é 4 x 1 para um e 5 x 1 para o outro.\n\nEm um domingo, os três amigos tiveram folga no mesmo dia e almoçaram juntos. Combinaram que, na folga seguinte comum aos três, eles almoçariam juntos novamente, o que aconteceu em",
+      "imagem": null,
+      "alternativas": {
+        "A": "uma terça-feira.",
+        "B": "uma quarta-feira.",
+        "C": "uma quinta-feira.",
+        "D": "uma sexta-feira.",
+        "E": "um sábado."
+      },
+      "correta": "A",
+      "justificativa": "Ciclos de folga: a cada 3, 5 e 6 dias. MMC(3, 5, 6) = 30. 30 dias = 4 semanas + 2 dias → domingo + 2 = terça-feira.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 23"
+    },
+    {
+      "id": "q24",
+      "numero": 24,
+      "disciplina": "matematica",
+      "assunto": "Razão e proporção — divisão proporcional",
+      "textoId": null,
+      "enunciado": "O gerente de um escritório resolveu distribuir para três de seus funcionários os 378 processos que precisavam ser arquivados. A quantidade de processos que cada funcionário arquivará será diretamente proporcional às horas que cada um deles tem disponíveis para o trabalho, sendo que um deles dispõe de 3 horas, outro dispõe de 5 horas e outro dispõe de 6 horas.\n\nDistribuídos dessa maneira, a quantidade somada de processos que os dois funcionários com menos horas disponíveis receberão para arquivar supera a quantidade a ser recebida pelo outro funcionário em",
+      "imagem": null,
+      "alternativas": {
+        "A": "65.",
+        "B": "70.",
+        "C": "58.",
+        "D": "54.",
+        "E": "48."
+      },
+      "correta": "D",
+      "justificativa": "378 ÷ (3 + 5 + 6) = 27 por hora. Partes: 81, 135 e 162. (81 + 135) − 162 = 54.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 24"
+    },
+    {
+      "id": "q25",
+      "numero": 25,
+      "disciplina": "matematica",
+      "assunto": "Porcentagem — equação",
+      "textoId": null,
+      "enunciado": "Sabe-se que o preço de um produto na loja A é o triplo do preço do mesmo produto na loja B. O lojista da loja A aplicou um desconto de x% no preço desse produto, o lojista da loja B aplicou um aumento também de x% no preço desse produto, e, após esses reajustes, o novo preço da loja A passou a ser o dobro do novo preço da loja B.\n\nCom essas informações, é correto afirmar que o valor de x é",
+      "imagem": null,
+      "alternativas": {
+        "A": "25.",
+        "B": "10.",
+        "C": "30.",
+        "D": "15.",
+        "E": "20."
+      },
+      "correta": "E",
+      "justificativa": "Preço em B = p; em A = 3p. 3p(1 − x) = 2p(1 + x) → 3 − 3x = 2 + 2x → x = 0,2 = 20%.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 25"
+    },
+    {
+      "id": "q26",
+      "numero": 26,
+      "disciplina": "matematica",
+      "assunto": "Regra de três inversa / tempo",
+      "textoId": null,
+      "enunciado": "Para executar uma tarefa, três funcionários gastaram 3 horas e 15 minutos. No dia seguinte, foram destacados cinco funcionários para executar a mesma tarefa. Esses cinco funcionários possuem a mesma capacidade de trabalho que os anteriores.\n\nDessa maneira, é correto afirmar que o tempo a menos que esses 5 funcionários gastaram para executar a tarefa foi de",
+      "imagem": null,
+      "alternativas": {
+        "A": "1 hora e 57 minutos.",
+        "B": "1 hora e 35 minutos.",
+        "C": "1 hora e 18 minutos.",
+        "D": "1 hora e 43 minutos.",
+        "E": "1 hora e 22 minutos."
+      },
+      "correta": "C",
+      "justificativa": "Grandezas inversas: 3 × 195 min = 5 × t → t = 117 min. Diferença: 195 − 117 = 78 min = 1 h 18 min. Pegadinha: A (1h57) é o tempo dos 5, não a diferença.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 26"
+    },
+    {
+      "id": "q27",
+      "numero": 27,
+      "disciplina": "matematica",
+      "assunto": "Sistema de equações do 1º grau",
+      "textoId": null,
+      "enunciado": "Para ter acesso à última prova de uma gincana, os componentes de cada equipe devem abrir um determinado envelope numerado que está em uma caixa na qual há 50 envelopes numerados, respectivamente, de 1 a 50. Para obter o número correto e abrir o envelope, é necessário calcular o valor numérico da seguinte expressão:\n\n2 · J + 7 · K + 7 · L − M\n\nOs valores das letras utilizadas na expressão podem ser obtidos por meio da resolução dos seguintes sistemas de equações:\n\nSistema 1: J − K = 2 e J + 3K = 10\nSistema 2: K + 5L = 7 e 4K − L = 7\nSistema 3: L + 3M = 10 e 2L − 4M = −10\n\nO número do envelope correto é",
+      "imagem": null,
+      "alternativas": {
+        "A": "37.",
+        "B": "26.",
+        "C": "31.",
+        "D": "42.",
+        "E": "19."
+      },
+      "correta": "B",
+      "justificativa": "Sistema 1: 4K = 8 → K = 2, J = 4. Sistema 2: 2 + 5L = 7 → L = 1. Sistema 3: 1 + 3M = 10 → M = 3. Expressão: 8 + 14 + 7 − 3 = 26.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 27"
+    },
+    {
+      "id": "q28",
+      "numero": 28,
+      "disciplina": "matematica",
+      "assunto": "Tabelas, média e porcentagem",
+      "textoId": null,
+      "enunciado": "A tabela a seguir mostra exemplos de 4 famílias, relacionando os ganhos mensais e os gastos mensais de cada uma com alimentação.\n\nTabela de ganhos e gastos com alimentação — mensal\nFamília A: ganhos R$ 1.800,00 | gastos R$ 480,00\nFamília B: ganhos R$ 2.600,00 | gastos R$ 520,00\nFamília C: ganhos R$ 4.500,00 | gastos R$ 740,00\nFamília D: ganhos R$ 8.100,00 | gastos R$ 1.120,00\n\nSeja R a média aritmética simples dos ganhos mensais dessas quatro famílias e seja T a média aritmética simples dos gastos com alimentação.\n\nEm comparação com R, o valor de T equivale a uma porcentagem mais próxima de",
+      "imagem": null,
+      "alternativas": {
+        "A": "16%",
+        "B": "18%",
+        "C": "17%",
+        "D": "15%",
+        "E": "19%"
+      },
+      "correta": "C",
+      "justificativa": "R = 17.000 ÷ 4 = 4.250. T = 2.860 ÷ 4 = 715. 715 ÷ 4.250 ≈ 0,168 ≈ 17%.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 28"
+    },
+    {
+      "id": "q29",
+      "numero": 29,
+      "disciplina": "matematica",
+      "assunto": "Sistema métrico — capacidade",
+      "textoId": null,
+      "enunciado": "Após uma denúncia, a polícia encontrou em um depósito três vasilhames contendo azeite adulterado. Cada vasilhame continha 56 litros desse azeite, que seriam envasados em vasilhames de 350 mL.\n\nSendo V o número de vasilhames de 350 mL necessários para envasar todo esse azeite, a soma dos algarismos de V é igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "8.",
+        "B": "11.",
+        "C": "13.",
+        "D": "12.",
+        "E": "9."
+      },
+      "correta": "D",
+      "justificativa": "3 × 56 L = 168 L = 168.000 mL. V = 168.000 ÷ 350 = 480. Soma dos algarismos: 4 + 8 + 0 = 12.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 29"
+    },
+    {
+      "id": "q30",
+      "numero": 30,
+      "disciplina": "matematica",
+      "assunto": "Sistema métrico — superfície",
+      "textoId": null,
+      "enunciado": "Um terreno retangular precisa ser vasculhado detalhadamente à procura de indícios de atividades ilícitas. Esse terreno tem 1,2 km de comprimento e 0,9 km de largura e será dividido em 300 quadrados de mesma área para facilitar o trabalho da polícia.\n\nA medida do lado de cada um desses 300 quadrados é",
+      "imagem": null,
+      "alternativas": {
+        "A": "48 m.",
+        "B": "55 m.",
+        "C": "72 m.",
+        "D": "60 m.",
+        "E": "35 m."
+      },
+      "correta": "D",
+      "justificativa": "Área: 1.200 m × 900 m = 1.080.000 m². Cada quadrado: 1.080.000 ÷ 300 = 3.600 m² → lado = √3.600 = 60 m.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 30"
+    },
+    {
+      "id": "q31",
+      "numero": 31,
+      "disciplina": "matematica",
+      "assunto": "Gráficos — setores e proporção",
+      "textoId": null,
+      "enunciado": "O gráfico a seguir deveria mostrar apenas os valores arrecadados por quatro pessoas em uma campanha de solidariedade:\n\nGráfico de setores “Distribuição da arrecadação (R$)”: Fabiana 182 · Luiz 141 · Mateus 49 · Cristina 81º\n\nNo entanto, a informação registrada no setor circular do gráfico que corresponde a Cristina não é do quanto ela arrecadou, mas sim de que esse setor tem 81º de abertura.\n\nA partir dos dados disponíveis, a diferença entre o valor arrecadado por Cristina e o valor arrecadado por Mateus é igual a",
+      "imagem": "/img/vunesp-2025/q31-pizza.png",
+      "imagemAlt": "Gráfico de setores: Fabiana 182, Luiz 141, Mateus 49 e o setor de Cristina marcado com 81 graus.",
+      "alternativas": {
+        "A": "48.",
+        "B": "52.",
+        "C": "45.",
+        "D": "63.",
+        "E": "59."
+      },
+      "correta": "E",
+      "justificativa": "Os outros três somam 182 + 141 + 49 = 372, que correspondem a 360º − 81º = 279º. Total = 372 × 360 ÷ 279 = 480. Cristina = 480 − 372 = 108. Diferença: 108 − 49 = 59.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 31"
+    },
+    {
+      "id": "q32",
+      "numero": 32,
+      "disciplina": "matematica",
+      "assunto": "Geometria — Pitágoras e perímetro",
+      "textoId": null,
+      "enunciado": "O polígono ABCDEFG a seguir, desenhado fora de escala, representa um terreno. Os pontos H, I e J representam pontos fora do terreno tais que AHIJ é um retângulo. São conhecidas as seguintes medidas, em metros: AB = 16; BH = 24; HC = 7; CD = 15; DI = 8; IE = 15; EF = 22; FJ = 3; JG = 4; GA = 26.\n\nO perímetro desse terreno é igual a",
+      "imagem": "/img/vunesp-2025/q32-terreno.png",
+      "imagemAlt": "Retângulo AHIJ com os cantos cortados: B e C no canto H, D e E no canto I, F e G no canto J; o polígono ABCDEFG é o terreno.",
+      "alternativas": {
+        "A": "126 m.",
+        "B": "101 m.",
+        "C": "104 m.",
+        "D": "109 m.",
+        "E": "121 m."
+      },
+      "correta": "A",
+      "justificativa": "Pitágoras nos cantos: BC = √(24² + 7²) = 25; DE = √(8² + 15²) = 17; FG = √(3² + 4²) = 5. Perímetro: 16 + 25 + 15 + 17 + 22 + 5 + 26 = 126 m.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 32"
+    },
+    {
+      "id": "q33",
+      "numero": 33,
+      "disciplina": "matematica",
+      "assunto": "Geometria — área",
+      "textoId": null,
+      "enunciado": "(Mesmo terreno da questão 32: polígono ABCDEFG dentro do retângulo AHIJ; AB = 16; BH = 24; HC = 7; CD = 15; DI = 8; IE = 15; EF = 22; FJ = 3; JG = 4; GA = 26, em metros.)\n\nQual é a área desse terreno?",
+      "imagem": "/img/vunesp-2025/q32-terreno.png",
+      "imagemAlt": "Retângulo AHIJ com os cantos cortados: B e C no canto H, D e E no canto I, F e G no canto J; o polígono ABCDEFG é o terreno.",
+      "alternativas": {
+        "A": "1.038 m²",
+        "B": "1.116 m²",
+        "C": "1.160 m²",
+        "D": "1.056 m²",
+        "E": "1.050 m²"
+      },
+      "correta": "E",
+      "justificativa": "Retângulo: AH = 16 + 24 = 40; AJ = 26 + 4 = 30 → 1.200 m². Triângulos retirados: 24 × 7 ÷ 2 = 84; 8 × 15 ÷ 2 = 60; 3 × 4 ÷ 2 = 6. Área: 1.200 − 150 = 1.050 m².",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 33"
+    },
+    {
+      "id": "q34",
+      "numero": 34,
+      "disciplina": "matematica",
+      "assunto": "Raciocínio lógico — sequências",
+      "textoId": null,
+      "enunciado": "A sequência a seguir foi criada com um padrão lógico matemático:\n\n5, 5, 10, 20, 60, 10, 10, 20, 40, 120, 15, 15, 30, 60, 180, 20, 20, 40, ...\n\nSeja J o 35º elemento dessa sequência, K o 44º elemento e L o 51º elemento.\n\nO valor numérico da expressão J − K − L é igual a",
+      "imagem": null,
+      "alternativas": {
+        "A": "175.",
+        "B": "180.",
+        "C": "170.",
+        "D": "185.",
+        "E": "165."
+      },
+      "correta": "D",
+      "justificativa": "Blocos de 5 termos: n, n, 2n, 4n, 12n, com n = 5, 10, 15... (bloco k tem n = 5k). 35º = 5º termo do bloco 7 (n = 35) → 12 × 35 = 420. 44º = 4º termo do bloco 9 (n = 45) → 180. 51º = 1º termo do bloco 11 → 55. 420 − 180 − 55 = 185.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 34"
+    },
+    {
+      "id": "q35",
+      "numero": 35,
+      "disciplina": "matematica",
+      "assunto": "Raciocínio lógico — quantificadores",
+      "textoId": null,
+      "enunciado": "Considere que as afirmações a seguir são verdadeiras:\nI. Todo jogador de futebol é um atleta.\nII. Há pessoas que gostam de música e que são jogadores de futebol.\n\nA partir dessas informações, é logicamente correto concluir que",
+      "imagem": null,
+      "alternativas": {
+        "A": "há algum atleta que gosta de música.",
+        "B": "não há pessoa que seja jogador de futebol e goste de música.",
+        "C": "os atletas que gostam de música não são jogadores de futebol.",
+        "D": "todo atleta gosta de música.",
+        "E": "qualquer pessoa que gosta de música é um atleta."
+      },
+      "correta": "A",
+      "justificativa": "Existe alguém que gosta de música e é jogador de futebol (II); todo jogador é atleta (I); logo, esse alguém é atleta que gosta de música. As outras não podem ser garantidas (ou contradizem II).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 35"
+    },
+    {
+      "id": "q36",
+      "numero": 36,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História Geral — Primeira Guerra Mundial",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nQuando falamos da Primeira Guerra Mundial, falamos muito sobre as batalhas, os novos armamentos, as estratégias militares, as origens e os desdobramentos do conflito. Isso tudo é muito importante. Mas precisamos falar mais da vida cotidiana, da história social, explorar a vida e os sentimentos dos soldados que participaram dos combates. Eles têm muito a dizer, e a partir dessas falas podemos compreender melhor as nuances da Grande Guerra. Mais do que um sistema de posição e fortificação, as trincheiras eram um ecossistema cultural, extremamente dinâmico e complexo.\n(Bruno Leal, em “A vida cotidiana nas trincheiras da Primeira Guerra Mundial”, Boletim Café História. Adaptado)\n\nEm relação às trincheiras na Primeira Guerra Mundial, é correto afirmar que",
+      "imagem": null,
+      "alternativas": {
+        "A": "surgiram a partir das convenções de guerra, que estabeleceram limites para os conflitos entre os exércitos e a população civil e restringiram o enfrentamento armado à linha de frente da guerra, reduzindo drasticamente a mortalidade dos civis.",
+        "B": "revelaram as ambiguidades da guerra, pois expressavam, ao mesmo tempo, o ódio nacionalista dos militares e o reconhecimento empático entre soldados de exércitos rivais, como no caso da trégua de Natal de 1914.",
+        "C": "se restringiram aos combates de guerra ocorridos fora do continente europeu, especialmente na África e na Ásia, enquanto o conflito na Europa ficou marcado pelo avanço por terra da Alemanha em relação à França.",
+        "D": "se constituíram como um espaço privilegiado de representação dos interesses nacionais de cada país envolvido no conflito, tendo em vista a participação equânime de todas as classes sociais na linha de frente da guerra.",
+        "E": "marcaram a última grande guerra antes do desenvolvimento tecnológico da indústria bélica, em um conflito caracterizado pela utilização de armas não automáticas e pela inexistência de granadas ou bombardeios aéreos."
+      },
+      "correta": "B",
+      "justificativa": "Na Trégua de Natal de 1914, soldados britânicos e alemães confraternizaram entre as trincheiras — exemplo da ambiguidade entre ódio nacionalista e empatia. A guerra de trincheiras foi típica da Frente Ocidental europeia (C errada) e usou metralhadoras, granadas e aviões (E errada).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 36"
+    },
+    {
+      "id": "q37",
+      "numero": 37,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História Geral — nazifascismo e Segunda Guerra",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nNo dia 1º de setembro de 1939, as Forças Armadas da Alemanha nazista cruzaram a fronteira polonesa sob as ordens de Hitler. Essa agressão sem declaração de guerra marcou o início da Segunda Guerra Mundial. Hitler justificou a invasão como Guerra Defensiva, acusando os poloneses de terem iniciado o conflito contra os alemães. Na verdade, o exército alemão usou de estratagemas para acusar os poloneses de terem iniciado o ataque à Alemanha.\n(Joelza Ester Domingues, “Início da Segunda Guerra Mundial”, Ensinar História. Adaptado)\n\nO expansionismo alemão apresentado no trecho está relacionado",
+      "imagem": null,
+      "alternativas": {
+        "A": "ao eixo Roma-Berlim, acordo firmado entre a Itália fascista e a Alemanha nazista que garantia aos italianos o controle de parte dos territórios no leste europeu que fossem conquistados pelo Terceiro Reich ao longo da década de 1930.",
+        "B": "à ambição nazista de enfrentar a União Soviética, reconhecida como a principal inimiga do Terceiro Reich, o que permitiria à Alemanha derrotar o comunismo e se expandir para o leste sem enfrentar as potências capitalistas ocidentais.",
+        "C": "ao final da Primeira Guerra Mundial, quando a Alemanha teve o seu território dividido em duas partes em razão da criação do estado nacional polonês e da abertura de um corredor que permitia o acesso da Polônia ao mar Báltico.",
+        "D": "à política antissemita da Alemanha, na medida em que o povo polonês era majoritariamente pertencente ao povo judeu, o que contribuiria para o projeto nazista de explorar a mão de obra judaica escravizada e depois exterminar os judeus.",
+        "E": "ao acordo estabelecido entre a Alemanha, a Inglaterra e a França depois da anexação da Áustria e da Tchecoslováquia pelos nazistas, quando as potências ocidentais concordaram em aceitar o expansionismo do Terceiro Reich para o leste europeu."
+      },
+      "correta": "C",
+      "justificativa": "O Tratado de Versalhes criou o “Corredor Polonês” (acesso da Polônia ao Báltico por Danzig), separando a Prússia Oriental do resto da Alemanha. Reaver esse território foi o pretexto da invasão de 1939. Em 1939 Hitler havia acabado de assinar o pacto de não agressão com a URSS (B errada).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 37"
+    },
+    {
+      "id": "q38",
+      "numero": 38,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — Era Vargas (Estado Novo)",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nGetúlio Vargas mandou realizar a cerimônia da queima das bandeiras estaduais, que teve lugar no Rio de Janeiro. Nessa cerimônia, foram hasteadas vinte e uma bandeiras nacionais em substituição às vinte e uma bandeiras estaduais que foram incineradas numa grande pira erguida no meio da praça, ao som do Hino Nacional tocado por várias bandas e cantado por milhares de colegiais, sob a regência do maestro Heitor Villa-Lobos.\n(Luís Nassif, “A cremação das bandeiras estaduais...”, Jornal GGN. Adaptado)\n\nA cerimônia a que o texto faz referência",
+      "imagem": null,
+      "alternativas": {
+        "A": "evidenciou a importância da política de desenvolvimento econômico nacional levada adiante pelo governo Vargas, no momento em que Getúlio anunciava a criação da Petrobrás e da Vale do Rio Doce.",
+        "B": "simbolizou o enfraquecimento dos poderes locais, regionais e estaduais e coincidiu com o início do Estado Novo, regime ditatorial marcado pela centralização política e pelo discurso nacionalista.",
+        "C": "marcou a resposta imediata do governo ao movimento comunista de 1935, reforçando os símbolos nacionais com o objetivo de combater as influências do internacionalismo soviético em solo nacional.",
+        "D": "representou o momento em que o Brasil decidiu ingressar na Segunda Guerra Mundial ao lado dos Aliados, fazendo uso de um forte discurso nacionalista para mobilizar a população contra o nazifascismo.",
+        "E": "ocorreu no início da Era Vargas, quando Getúlio tentou a conciliação com as elites estaduais derrotadas em 1930, ainda que o fracasso dessa política tenha culminado na Revolução Constitucionalista de 1932."
+      },
+      "correta": "B",
+      "justificativa": "A queima das bandeiras estaduais (novembro de 1937) marcou simbolicamente o Estado Novo: centralização do poder e fim da autonomia dos estados, com a Constituição de 1937 abolindo os símbolos estaduais. A Petrobras é de 1953 (A).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 38"
+    },
+    {
+      "id": "q39",
+      "numero": 39,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — Constituições republicanas",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nAs Constituições de 1934 e de 1946 marcaram períodos democráticos no país. A Carta de 1934 dava amplos poderes aos Estados e assegurava preponderância do Poder Legislativo. A de 1946, elaborada após o período autoritário do Estado Novo, reforçou direitos individuais e políticos e estabeleceu independência dos Poderes Judiciário e Legislativo e separação entre igreja e Estado.\n(Agência Senado, “Constituições de 1934 e de 1946 marcam períodos democráticos”. Adaptado)\n\nAinda que tenha reforçado direitos políticos, a Constituição de 1946 não assegurou o voto",
+      "imagem": null,
+      "alternativas": {
+        "A": "das mulheres.",
+        "B": "obrigatório.",
+        "C": "secreto.",
+        "D": "dos analfabetos.",
+        "E": "direto."
+      },
+      "correta": "D",
+      "justificativa": "A Constituição de 1946 manteve o voto secreto, direto, obrigatório e feminino, mas excluiu os analfabetos — que só passaram a votar com a EC 25/1985, confirmada pela CF/88 (voto facultativo).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 39"
+    },
+    {
+      "id": "q40",
+      "numero": 40,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — movimentos sociais no período militar",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nCriado em 1973, a partir dos Clubes de Mães e das Comunidades Eclesiais de Base (CEB) da Igreja Católica na periferia sul de São Paulo, o Movimento do Custo de Vida (MCV) incorporou outras forças políticas, cresceu em número e articulação e, em 1978, colocou nas ruas mais de 20 mil pessoas, em um ato público realizado na Praça da Sé, em pleno período militar.\n(José Tadeu Arantes, “Estudo resgata a história do movimento do Custo de Vida”, Agência Fapesp. Adaptado)\n\nO movimento citado no texto foi",
+      "imagem": null,
+      "alternativas": {
+        "A": "um desdobramento da estratégia da esquerda armada, que manteve a guerrilha e adentrou os movimentos sociais, passando a influenciá-los.",
+        "B": "uma mobilização das lideranças políticas do MDB em busca de base social, com o objetivo de derrotar o regime militar nas urnas e ampliar a oposição.",
+        "C": "o resultado do enfraquecimento das lutas de oposição na política institucional, o que levou os trabalhadores a construírem alternativas populares.",
+        "D": "uma consequência da política econômica do período do milagre, que resultou em retração econômica e decrescimento do PIB.",
+        "E": "a resposta a um processo inflacionário que corroía o poder aquisitivo das camadas populares, sem que houvesse a contrapartida de elevações salariais."
+      },
+      "correta": "E",
+      "justificativa": "O MCV denunciava a carestia: inflação alta com arrocho salarial. O “milagre econômico” teve crescimento alto do PIB (D errada), mas concentrou renda.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 40"
+    },
+    {
+      "id": "q41",
+      "numero": 41,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "História do Brasil — abertura política e redemocratização",
+      "textoId": null,
+      "enunciado": "Leia o texto a seguir:\n\nTancredo Neves apoiou a campanha das Diretas Já, pela volta da eleição direta para presidente, porém entendia que o caminho viável para vitória da oposição seria o voto indireto no colégio eleitoral, conforme relatou em 1983 ao Jornal do Brasil: “A campanha pelas diretas é necessária, mas lírica. E o PMDB necessita instrumentalizar-se para a negociação possível”.\n(Guilherme Mazui e outros, “Há 40 anos morria Tancredo Neves, peça-chave da redemocratização”, G1. Adaptado)\n\nO contexto político em questão resultou",
+      "imagem": null,
+      "alternativas": {
+        "A": "na derrota da emenda das Diretas Já no Congresso e na eleição indireta de Tancredo Neves como o primeiro presidente civil depois de 21 anos de regime militar.",
+        "B": "na eleição direta de Tancredo à presidência, ainda que a esquerda tivesse alguma desconfiança em relação ao candidato, considerado muito conservador.",
+        "C": "no fracasso das negociações entre Tancredo e os militares, o que empurrou o político mineiro para uma base social de esquerda em busca de voto e apoio.",
+        "D": "na perseguição dos militares a Tancredo, na medida em que ele se tornou o principal líder da oposição ao regime militar, o que resultou na cassação de seus direitos políticos.",
+        "E": "na ampliação das lutas sociais que fortaleceram o apoio à candidatura de Tancredo Neves, transformando-o no primeiro presidente civil a cumprir o mandato desde o início do regime militar."
+      },
+      "correta": "A",
+      "justificativa": "A Emenda Dante de Oliveira foi derrotada em 1984; em janeiro de 1985 o Colégio Eleitoral elegeu Tancredo, que adoeceu e morreu sem tomar posse (E errada; quem governou foi Sarney).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 41"
+    },
+    {
+      "id": "q42",
+      "numero": 42,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — Guerra Fria e nova ordem mundial",
+      "textoId": null,
+      "enunciado": "Em 1949, durante o contexto da Guerra Fria, foi criada uma aliança militar que reunia países capitalistas liderados pelos Estados Unidos, com o objetivo de garantir defesa mútua contra possíveis ataques do bloco socialista. Após o fim da Guerra Fria, essa aliança passou por reestruturações e ampliou sua área de atuação, incluindo intervenções em diferentes partes do mundo.\n\nO texto faz referência",
+      "imagem": null,
+      "alternativas": {
+        "A": "à Organização do Tratado de Segurança Coletiva.",
+        "B": "à Organização Mundial do Comércio.",
+        "C": "à Organização do Tratado do Atlântico Norte.",
+        "D": "à Organização das Nações Unidas.",
+        "E": "ao Pacto de Varsóvia."
+      },
+      "correta": "C",
+      "justificativa": "A OTAN (NATO) foi criada em 1949 sob liderança dos EUA. O Pacto de Varsóvia (1955) era a aliança do bloco socialista.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 42"
+    },
+    {
+      "id": "q43",
+      "numero": 43,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — problemas ambientais",
+      "textoId": null,
+      "enunciado": "Fenômeno essencial para a manutenção da vida na Terra, que consiste na retenção de grande parte do calor irradiado pela superfície terrestre nas partículas de gases presentes na atmosfera, que absorvem a radiação infravermelha emitida pela Terra, impedindo que todo esse calor se dissipe para o espaço.\n\nO conceito apresentado refere-se",
+      "imagem": null,
+      "alternativas": {
+        "A": "ao aquecimento global.",
+        "B": "ao efeito estufa.",
+        "C": "à inversão térmica.",
+        "D": "ao saldo de radiação de onda curta.",
+        "E": "à camada de ozônio."
+      },
+      "correta": "B",
+      "justificativa": "O efeito estufa é natural e essencial à vida. O aquecimento global (A) é a intensificação desse efeito pela ação humana.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 43"
+    },
+    {
+      "id": "q44",
+      "numero": 44,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — população e agropecuária",
+      "textoId": null,
+      "enunciado": "O processo histórico que marcou a transição do trabalho escravo para o sistema de colonato e impulsionou a reorganização fundiária, especialmente com a ocupação de áreas do Sul do Brasil por imigrantes camponeses europeus, está associado com",
+      "imagem": null,
+      "alternativas": {
+        "A": "a expansão pecuária no Centro-Sul.",
+        "B": "a expansão cafeeira nos séculos XIX e início do XX.",
+        "C": "o surto industrial brasileiro da Era Vargas.",
+        "D": "o ciclo do ouro no século XVIII.",
+        "E": "o ciclo da borracha na Amazônia."
+      },
+      "correta": "B",
+      "justificativa": "A expansão do café trouxe imigrantes europeus para substituir a mão de obra escravizada (colonato nas fazendas paulistas) e incentivou colônias de pequenos proprietários no Sul.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 44"
+    },
+    {
+      "id": "q45",
+      "numero": 45,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia Geral — problemas ambientais",
+      "textoId": null,
+      "enunciado": "Corresponde ao tamanho das áreas produtivas de terra e de mar necessárias para gerar produtos, bens e serviços que sustentam determinados estilos de vida. Em outras palavras, trata-se de uma forma de traduzir, em hectares (ha), a extensão de território que uma pessoa ou toda uma sociedade utiliza, em média, para se sustentar. É, ainda, considerada uma metodologia de contabilidade ambiental que avalia o impacto do consumo sobre os recursos naturais.\n\nO texto aborda o conceito de",
+      "imagem": null,
+      "alternativas": {
+        "A": "capacidade de carga ambiental.",
+        "B": "desenvolvimento sustentável.",
+        "C": "biocapacidade.",
+        "D": "pegada ecológica.",
+        "E": "sustentabilidade ambiental."
+      },
+      "correta": "D",
+      "justificativa": "Pegada ecológica mede a área (em hectares globais) necessária para sustentar o consumo. Biocapacidade (C) é o que a natureza consegue oferecer — o “outro lado” da conta.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 45"
+    },
+    {
+      "id": "q46",
+      "numero": 46,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — clima e vegetação",
+      "textoId": null,
+      "enunciado": "A floresta é responsável pela geração, por meio do processo de evapotranspiração, de grande parte da umidade disponível nela. Parte dessa umidade é carregada pelos ventos, provocando chuvas nos biomas Cerrado e Pantanal.\n\nEsse processo é também conhecido como",
+      "imagem": null,
+      "alternativas": {
+        "A": "zona de convergência intertropical.",
+        "B": "aquíferos porosos.",
+        "C": "linhas de instabilidade.",
+        "D": "ciclo hidrológico local.",
+        "E": "rios voadores."
+      },
+      "correta": "E",
+      "justificativa": "“Rios voadores” são os fluxos de umidade da Amazônia levados pelos ventos para o Centro-Oeste, Sudeste e Sul.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 46"
+    },
+    {
+      "id": "q47",
+      "numero": 47,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Geografia do Brasil — domínios morfoclimáticos",
+      "textoId": null,
+      "enunciado": "Região de aproximadamente 400 mil quilômetros quadrados de área, sujeita a climas subtropicais úmidos de planaltos com invernos relativamente brandos. Em sua acepção mais ampla, coincide com o setor do Planalto Meridional brasileiro.\n\nO texto refere-se ao domínio morfoclimático:",
+      "imagem": null,
+      "alternativas": {
+        "A": "araucárias.",
+        "B": "caatinga.",
+        "C": "mares de morros.",
+        "D": "amazônico.",
+        "E": "cerrado."
+      },
+      "correta": "A",
+      "justificativa": "Na classificação de Aziz Ab’Sáber, o domínio das araucárias corresponde aos planaltos subtropicais do Sul (Planalto Meridional).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 47"
+    },
+    {
+      "id": "q48",
+      "numero": 48,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — política nacional (out/2026)",
+      "textoId": null,
+      "enunciado": "No dia 25 de outubro de 2026, os eleitores brasileiros voltaram às urnas para o segundo turno da eleição presidencial. Segundo o Tribunal Superior Eleitoral (TSE), o vencedor obteve 51,79% dos votos válidos, revertendo a desvantagem que tivera no primeiro turno, realizado em 4 de outubro.\n\nO resultado mencionado refere-se à",
+      "imagem": null,
+      "alternativas": {
+        "A": "eleição de Flávio Bolsonaro (PL), que derrotou o presidente Luiz Inácio Lula da Silva (PT) e interrompeu a sequência de reeleições presidenciais.",
+        "B": "reeleição de Luiz Inácio Lula da Silva (PT), que derrotou Flávio Bolsonaro (PL) e terá Geraldo Alckmin (PSB) como vice-presidente.",
+        "C": "reeleição de Luiz Inácio Lula da Silva (PT), que derrotou Flávio Bolsonaro (PL) e terá Alfredo Gaspar (PL) como vice-presidente.",
+        "D": "eleição de Geraldo Alckmin (PSB), que substituiu Lula na chapa governista e derrotou Flávio Bolsonaro (PL).",
+        "E": "reeleição de Luiz Inácio Lula da Silva (PT), decidida ainda no primeiro turno, com mais da metade dos votos válidos."
+      },
+      "correta": "B",
+      "justificativa": "Lula (PT) venceu o 2º turno com 51,79% contra 48,21% de Flávio Bolsonaro (PL), depois de ficar atrás no 1º turno (45,16% × 47,03%). O vice eleito é Geraldo Alckmin (PSB); Alfredo Gaspar (PL) era o vice da chapa derrotada. Fonte dos números: TSE, via Wikipédia e InfoMoney (consultados em 19/11/2026).",
+      "origem": "inedita",
+      "fonte": "Questão inédita (estilo VUNESP) — fatos de outubro de 2026"
+    },
+    {
+      "id": "q49",
+      "numero": 49,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — esporte e sociedade (jul/2026)",
+      "textoId": null,
+      "enunciado": "No dia 19 de julho de 2026, no MetLife Stadium, em Nova Jersey (EUA), foi disputada a final da primeira Copa do Mundo masculina de futebol com 48 seleções, sediada em conjunto por Estados Unidos, Canadá e México. Após empate sem gols no tempo normal, a seleção campeã venceu a Argentina por 1 a 0 na prorrogação e conquistou o segundo título mundial de sua história.\n\nA seleção campeã da Copa do Mundo de 2026 foi a",
+      "imagem": null,
+      "alternativas": {
+        "A": "França.",
+        "B": "Inglaterra.",
+        "C": "Alemanha.",
+        "D": "Espanha.",
+        "E": "Portugal."
+      },
+      "correta": "D",
+      "justificativa": "A Espanha venceu a Argentina por 1 a 0, gol de Ferran Torres na prorrogação, e conquistou seu 2º título (o 1º foi em 2010). A Alemanha já tem quatro títulos e Portugal nunca havia sido campeão. Fontes: FIFA e GCMais (19/07/2026).",
+      "origem": "inedita",
+      "fonte": "Questão inédita (estilo VUNESP) — fatos de julho de 2026"
+    },
+    {
+      "id": "q50",
+      "numero": 50,
+      "disciplina": "conhecimentos-gerais",
+      "assunto": "Atualidades — meio ambiente internacional (nov/2026)",
+      "textoId": null,
+      "enunciado": "Entre 9 e 20 de novembro de 2026, ocorreu a 31ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (COP31), que sucedeu a COP30, realizada em Belém (PA) em 2025. Por um arranjo inédito, acertado justamente em Belém, o país-sede ficou com a presidência da conferência e com a cúpula de líderes, enquanto a Austrália, que também disputava o direito de sediar o evento, assumiu a presidência das negociações.\n\nA COP31 foi sediada",
+      "imagem": null,
+      "alternativas": {
+        "A": "nos Emirados Árabes Unidos, na cidade de Dubai.",
+        "B": "no Azerbaijão, na cidade de Baku.",
+        "C": "na Turquia, na cidade de Antália.",
+        "D": "no Egito, na cidade de Sharm el-Sheikh.",
+        "E": "na Austrália, na cidade de Adelaide."
+      },
+      "correta": "C",
+      "justificativa": "A COP31 foi em Antália, na Turquia; o ministro turco Murat Kurum presidiu a conferência e o australiano Chris Bowen, as negociações. Dubai (COP28, 2023), Baku (COP29, 2024) e Sharm el-Sheikh (COP27, 2022) sediaram edições anteriores. Fonte: ONU Brasil (brasil.un.org).",
+      "origem": "inedita",
+      "fonte": "Questão inédita (estilo VUNESP) — fatos de novembro de 2026"
+    },
+    {
+      "id": "q51",
+      "numero": 51,
+      "disciplina": "informatica",
+      "assunto": "Excel 2016 — funções (CONT.SES)",
+      "textoId": null,
+      "enunciado": "Em uma planilha de escala de serviço no MS-Excel 2016 (versão em português brasileiro), a coluna A contém o identificador do policial, a coluna B contém as horas cumpridas pelo policial no mês, em formato numérico, e a coluna C indica o pelotão (“A”, “B” ou “C”). A primeira linha contém o cabeçalho das colunas (A1:C1) e os dados estão completamente preenchidos no intervalo de células A2:C31, sendo que cada uma das 30 linhas representa um policial diferente. O comandante pede a quantidade de policiais do pelotão A que cumpriram 160 horas ou mais no mês e o soldado decide usar uma fórmula em E2.\n\nConsiderando o separador ponto e vírgula (;) no Excel em pt-BR, qual fórmula atende ao pedido sem criar colunas auxiliares?",
+      "imagem": null,
+      "alternativas": {
+        "A": "=CONT.SE(C2:C31;\"A\")",
+        "B": "=CONT.VALORES(B2:B31;\"A\")",
+        "C": "=SE(C2:C31=\"A\";B2:B31>=160)",
+        "D": "=CONT.SES(C2:C31;\"A\";B2:B31;\">=160\")",
+        "E": "=SOMASE(B2:B31;\">=160\")"
+      },
+      "correta": "D",
+      "justificativa": "CONT.SES conta linhas que atendem a vários critérios ao mesmo tempo: pelotão “A” e horas “>=160”. CONT.SE (A) usa só um critério; SOMASE (E) soma em vez de contar.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 51"
+    },
+    {
+      "id": "q52",
+      "numero": 52,
+      "disciplina": "informatica",
+      "assunto": "Correio eletrônico — Outlook 2016 (limite de anexos)",
+      "textoId": null,
+      "enunciado": "Para enviar fotos de local de ocorrência ao setor de inteligência, o soldado criou uma nova mensagem no aplicativo de desktop MS-Outlook 2016, em sua configuração padrão, e clicou em Anexar arquivo, localizando D:\\Operacionais\\Fotos*.jpg. Ele selecionou três fotos de 9 MB cada, totalizando 27 MB de anexos. O servidor de e-mail da corporação possui uma política que define o limite máximo de tamanho de mensagem em 25 MB.\n\nCom base nesse cenário, o que acontece quando o usuário clicar no botão “Enviar”?",
+      "imagem": null,
+      "alternativas": {
+        "A": "A mensagem é dividida automaticamente em múltiplas mensagens menores.",
+        "B": "O e-mail é enviado normalmente, mas os anexos acima do limite são removidos automaticamente.",
+        "C": "O Outlook converte automaticamente as imagens para o formato .png para reduzir o tamanho.",
+        "D": "O setor de inteligência não recebe a mensagem devido ao tamanho dos anexos exceder o limite permitido.",
+        "E": "As imagens são automaticamente compactadas pelo Outlook em .jpeg para caber no limite."
+      },
+      "correta": "D",
+      "justificativa": "A mensagem (27 MB, e ainda maior com a codificação dos anexos) passa do limite do servidor e é rejeitada; o Outlook não divide, não remove anexos nem converte imagens automaticamente.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 52"
+    },
+    {
+      "id": "q53",
+      "numero": 53,
+      "disciplina": "informatica",
+      "assunto": "Google Workspace — Google Drive (compartilhamento)",
+      "textoId": null,
+      "enunciado": "Um soldado criou, no Google Drive, uma pasta com os relatórios de ocorrências do mês e precisa compartilhá-la com um sargento, de modo que este possa visualizar os arquivos e inserir comentários neles, mas sem poder alterar o conteúdo dos documentos nem gerenciar o compartilhamento da pasta.\n\nNa janela “Compartilhar”, em sua configuração padrão, o soldado deve atribuir ao sargento o papel de",
+      "imagem": null,
+      "alternativas": {
+        "A": "Editor.",
+        "B": "Leitor.",
+        "C": "Comentarista.",
+        "D": "Proprietário.",
+        "E": "Administrador."
+      },
+      "correta": "C",
+      "justificativa": "No Google Drive, os papéis são: Leitor (só visualiza), Comentarista (visualiza e comenta/sugere, sem alterar o conteúdo) e Editor (edita, organiza e pode compartilhar). “Administrador” não é papel de compartilhamento de arquivos, e a propriedade (D) daria controle total.",
+      "origem": "inedita",
+      "fonte": "Questão inédita (estilo VUNESP) — substitui a questão 53 anulada da prova de 2025"
+    },
+    {
+      "id": "q54",
+      "numero": 54,
+      "disciplina": "informatica",
+      "assunto": "Internet — navegador (atalhos)",
+      "textoId": null,
+      "enunciado": "O soldado precisa imprimir a página de um mapa on-line com rotas de deslocamento e quer checar o layout antes de gastar papel e tinta. Ele acessa o site institucional (via URL https://…) no navegador Google Chrome (Versão 141.0.7390.108 - 64 bits) em um computador com sistema operacional Windows, em configuração padrão. Nos navegadores modernos, existe um atalho de teclado que abre diretamente a interface de impressão com visualização prévia automática do documento, permitindo verificar como o conteúdo será impresso no papel e ajustar configurações como Orientação e Margens antes de enviar para a impressora física.\n\nNesse contexto, qual atalho de teclado o soldado deve utilizar para acessar diretamente a interface padrão de impressão com visualização prévia no Google Chrome?",
+      "imagem": null,
+      "alternativas": {
+        "A": "Ctrl+P",
+        "B": "Ctrl+F",
+        "C": "Ctrl+S",
+        "D": "Ctrl+N",
+        "E": "Ctrl+I"
+      },
+      "correta": "A",
+      "justificativa": "Ctrl+P (print) abre a impressão com visualização. Ctrl+F localiza na página; Ctrl+S salva a página; Ctrl+N abre nova janela.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 54"
+    },
+    {
+      "id": "q55",
+      "numero": 55,
+      "disciplina": "informatica",
+      "assunto": "PowerPoint 2016 — animações",
+      "textoId": null,
+      "enunciado": "Durante a preparação de uma apresentação sobre as atividades do departamento, o usuário criou um slide no MS-PowerPoint 2016, em sua configuração padrão, com uma única caixa de texto contendo três parágrafos: “Ensino”, “Pesquisa” e “Extensão”. Ele aplica o efeito “Aparecer” (guia Animações) à caixa de texto e define “Iniciar”: “Ao clicar”. Para que cada parágrafo dessa mesma caixa de texto seja animado individualmente, um por clique, o assistente deve clicar no botão ________, na guia “Animações”, e configurar a animação do texto como “Por Parágrafo”.\n\nAssinale a alternativa que preenche corretamente a lacuna do texto.",
+      "imagem": null,
+      "alternativas": {
+        "A": "Mais Trajetórias de Animação",
+        "B": "Gatilho",
+        "C": "Copiar Animação",
+        "D": "Opções de Efeito",
+        "E": "Adicionar Animação"
+      },
+      "correta": "D",
+      "justificativa": "Em Animações > Opções de Efeito escolhe-se a “Sequência”: Como Um Objeto, Tudo ao Mesmo Tempo ou Por Parágrafo.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 55"
+    },
+    {
+      "id": "q56",
+      "numero": 56,
+      "disciplina": "administracao-publica",
+      "assunto": "CF/88 — Segurança Pública (art. 144)",
+      "textoId": null,
+      "enunciado": "Diante da instauração de uma grave crise nacional de segurança pública impulsionada pela atuação de uma máfia, a Presidência da República, por meio do Ministério da Defesa, avalia a possibilidade do acionamento das forças auxiliares e reserva para apoiar o Exército Brasileiro na atuação terrestre. Caso sejam acionadas, além das polícias militares, o exército poderá contar também com",
+      "imagem": null,
+      "alternativas": {
+        "A": "as guardas metropolitanas.",
+        "B": "os corpos de bombeiros militares.",
+        "C": "as polícias civis.",
+        "D": "a polícia federal.",
+        "E": "as polícias penais."
+      },
+      "correta": "B",
+      "justificativa": "CF/88, art. 144, § 6º: “As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores...”. Só PM e bombeiros militares são forças auxiliares e reserva do Exército.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 56"
+    },
+    {
+      "id": "q57",
+      "numero": 57,
+      "disciplina": "administracao-publica",
+      "assunto": "Decreto estadual 68.155/23 — prazo de resposta",
+      "textoId": null,
+      "enunciado": "Um cidadão apresentou, pela Plataforma Integrada de Ouvidoria e Acesso à Informação, pedido de acesso a uma informação que não estava disponível para acesso imediato em um órgão da Administração Pública estadual paulista.\n\nNos termos do Decreto estadual nº 68.155/2023, o órgão deverá responder ao pedido em prazo não superior a",
+      "imagem": null,
+      "alternativas": {
+        "A": "10 dias, prorrogável por mais 5 dias, a critério do órgão, sem necessidade de comunicar o interessado.",
+        "B": "15 dias, improrrogável.",
+        "C": "20 dias, prorrogável por 10 dias, mediante justificativa, dando-se ciência ao interessado.",
+        "D": "30 dias, prorrogável por igual período, mediante justificativa.",
+        "E": "20 dias, prorrogável por igual período, independentemente de justificativa."
+      },
+      "correta": "C",
+      "justificativa": "Decreto 68.155/2023, art. 14: não sendo possível o acesso imediato, o órgão deve responder “em prazo não superior a 20 (vinte) dias”; § 1º: “O prazo [...] poderá ser prorrogado por 10 (dez) dias, mediante justificativa, dando-se ciência ao interessado.” (Mesmo prazo do art. 11 da Lei 12.527/11.)",
+      "origem": "inedita",
+      "fonte": "Questão inédita (estilo VUNESP) — substitui a questão 57 anulada da prova de 2025"
+    },
+    {
+      "id": "q58",
+      "numero": 58,
+      "disciplina": "administracao-publica",
+      "assunto": "Constituição do Estado de SP — Polícia Militar",
+      "textoId": null,
+      "enunciado": "Recentemente, em solenidade na Academia de Polícia Militar do Barro Branco, na capital paulista, o Governo do Estado de São Paulo oficializou a troca do Comando Geral da Polícia Militar. Para a nomeação a esse cargo, o oficial do Quadro de Oficiais Policiais Militares",
+      "imagem": null,
+      "alternativas": {
+        "A": "pode estar na ativa ou na reserva.",
+        "B": "precisa ter experiência prévia como Chefe da Casa Militar.",
+        "C": "deve ocupar o último posto do referido quadro.",
+        "D": "requer aprovação em escrutínio entre seus pares.",
+        "E": "necessariamente integra o Tribunal de Justiça Militar Estadual."
+      },
+      "correta": "C",
+      "justificativa": "Constituição do Estado de SP, art. 141, § 1º: “O Comandante-Geral da Polícia Militar será nomeado pelo Governador do Estado dentre oficiais da ativa, ocupantes do último posto do Quadro de Oficiais Policiais Militares...”. Precisa estar na ativa (A errada).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 58"
+    },
+    {
+      "id": "q59",
+      "numero": 59,
+      "disciplina": "administracao-publica",
+      "assunto": "CF/88 — Direitos e deveres individuais e direitos políticos",
+      "textoId": null,
+      "enunciado": "Os direitos e garantias fundamentais, nos quais estão incluídos os direitos e deveres individuais e coletivos e os direitos políticos, são um conjunto de preceitos que buscam assegurar a dignidade da pessoa humana e que estão presentes na Constituição Federal brasileira de 1988. Frente ao exposto, é correto afirmar que",
+      "imagem": null,
+      "alternativas": {
+        "A": "o conscrito pode alistar-se como eleitor, mas não como elegível, durante o período do serviço militar obrigatório.",
+        "B": "é assegurada a prestação de assistência religiosa nas entidades civis, mas não militares, de internação coletiva.",
+        "C": "é plena a liberdade de associação de caráter paramilitar, desde que tenha como objetivo fins lícitos.",
+        "D": "é admitida prisão em caso de transgressão militar sem flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente.",
+        "E": "a ação de grupo armado militar contra a ordem constitucional e o Estado Democrático, apesar de ser um crime inafiançável, é prescritível."
+      },
+      "correta": "D",
+      "justificativa": "CF/88, art. 5º, LXI: ninguém será preso senão em flagrante ou por ordem escrita e fundamentada de autoridade judiciária, “salvo nos casos de transgressão militar ou crime propriamente militar”. Erros: A — conscrito não pode alistar-se (art. 14, § 2º); B — assistência religiosa também nas militares (art. 5º, VII); C — vedada a de caráter paramilitar (art. 5º, XVII); E — é inafiançável e imprescritível (art. 5º, XLIV).",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 59"
+    },
+    {
+      "id": "q60",
+      "numero": 60,
+      "disciplina": "administracao-publica",
+      "assunto": "Lei 12.527/11 (LAI) — graus de sigilo",
+      "textoId": null,
+      "enunciado": "Por meio da plataforma Fala.SP, um cidadão apresentou pedido de acesso a informações de interesse público destinadas à Polícia Militar do Estado de São Paulo. Dentro do prazo legal, o pedido formulado por esse cidadão foi indeferido pelo órgão militar. No inteiro teor de decisão de negativa de acesso, verificou-se que a disponibilização das informações requeridas comprometeria atividades de inteligência, bem como de investigação ou fiscalização em andamento, relacionadas com a prevenção de infrações. Como consequência desse motivo, as informações requeridas apresentavam graus de sigilo ultrassecreto, secreto e reservado, o que corresponde, respectivamente, aos seguintes prazos máximos:",
+      "imagem": null,
+      "alternativas": {
+        "A": "25, 20 e 15 anos.",
+        "B": "20, 15 e 10 anos.",
+        "C": "25, 15 e 5 anos.",
+        "D": "20, 10 e 5 anos.",
+        "E": "25, 10 e 5 anos."
+      },
+      "correta": "C",
+      "justificativa": "Lei 12.527/11, art. 24, § 1º (repetido no art. 29 do Decreto estadual 68.155/23): ultrassecreta — 25 anos; secreta — 15 anos; reservada — 5 anos.",
+      "origem": "prova",
+      "fonte": "VUNESP 2025 — Soldado PM-SP — questão 60"
+    }
+  ]
+}
